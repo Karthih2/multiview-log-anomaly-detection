@@ -1,0 +1,15 @@
+phase,seconds,peak_memory_mb
+pipeline:ingest,72.9,not measured
+pipeline:duplicates,17.1,not measured
+pipeline:parse,143.8,not measured
+pipeline:structural,25.3,not measured
+pipeline:semantic,64.4,3810.1
+pipeline:temporal,384.6,not measured
+pipeline:fusion,106.9,not measured
+pipeline:manifest,4.4,not measured
+evaluation:load_scores,0.9,not measured
+evaluation:load_labels,2.8,not measured
+evaluation:validation_selection,184.9,not measured
+evaluation:locked_evaluation,66.5,not measured
+evaluation:error_analysis,0.6,not measured
+evaluation:total (process peak),255.7,2558.4

@@ -1,0 +1,27 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+.env
+
+# Data: full log and all stage outputs stay local (samples are kept)
+data/raw/bgl/BGL.log
+data/processed/
+*.log
+!data/samples/bgl/*.log
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pkl
+*.joblib
+
+# Large generated tables
+results/tables/bgl_malformed_rows.csv
+
+# No Markdown files except the README (report_notes.md stays local)
+*.md
+!README.md

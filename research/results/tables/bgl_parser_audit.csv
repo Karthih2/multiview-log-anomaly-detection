@@ -1,0 +1,22 @@
+metric,value
+input_rows,4713493
+parsed_rows,4713493
+timestamp_sorted,True
+null_template_id,0
+empty_template,0
+param_alignment_failures,0
+n_templates,1848
+param_count_min,0
+param_count_max,27
+param_count_mean,1.4052491432574525
+parse_seconds,127.1
+drain_config,"{""drain_depth"": 4, ""drain_sim_th"": 0.5, ""drain_max_children"": 100, ""drain_max_clusters"": null, ""profiling_enabled"": false}"
+template_text,row-time template (causal); final text in bgl_template_summary
+template_summary_csv,control characters in templates escaped as \xNN
+ordering,"parsed in (timestamp,row_id) order from Section 1"
+rows_train,2828095
+templates_train,512
+rows_validation,942699
+templates_validation,670
+rows_test,942699
+templates_test,1064

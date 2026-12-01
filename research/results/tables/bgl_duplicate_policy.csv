@@ -1,0 +1,12 @@
+metric,value
+policy,preserve
+rationale,duplicates are consecutive raw lines with the same microsecond timestamp: valid repeated log events; removing them would alter template frequencies; split cuts never separate equal timestamps so no train/test leakage
+compared_columns,"unix_ts,date,node,node_repeat,type,component,level,content,timestamp"
+rows_before,4713493
+rows_after,4713493
+duplicate_groups,4
+rows_in_duplicate_groups,8
+extra_copies,4
+extra_copy_fraction,8.486275464925905e-07
+groups_with_non_consecutive_row_ids,0
+groups_spanning_multiple_splits,0

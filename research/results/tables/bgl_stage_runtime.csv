@@ -1,0 +1,9 @@
+stage,module,started_utc,seconds,exit_code
+ingest,bgl_prep.pipeline,2026-12-01T04:51:06+00:00,72.9,0
+duplicates,bgl_prep.duplicates,2026-12-01T04:52:19+00:00,17.1,0
+parse,bgl_prep.parse_run,2026-12-01T04:52:36+00:00,143.8,0
+structural,bgl_prep.structural_run,2026-12-01T04:55:00+00:00,25.3,0
+semantic,bgl_prep.semantic_run,2026-12-01T04:57:17+00:00,64.4,0
+temporal,bgl_prep.temporal_run,2026-12-01T04:58:21+00:00,384.6,0
+fusion,bgl_prep.fusion_run,2026-12-01T05:04:46+00:00,106.9,0
+manifest,bgl_prep.manifest,2026-12-01T05:06:33+00:00,4.4,0

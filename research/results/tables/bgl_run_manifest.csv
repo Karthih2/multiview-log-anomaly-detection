@@ -1,0 +1,54 @@
+section,key,value
+dataset,filename,BGL.log
+dataset,size_bytes,743185031
+dataset,sha256,666130b15ef44eb32fd02bd053e6c6e007c37696b5e7e8b9d8e45b729876a5d2
+counts,raw_lines,4747963
+counts,cleaned_rows,4713493
+counts,malformed_or_removed_rows,34470
+duplicates,policy,preserve
+duplicates,duplicate_groups,4
+duplicates,extra_copies,4
+duplicates,rows_after,4713493
+split,train_rows,2828095
+split,train_timestamp_min,2005-06-03 15:42:50.363779
+split,train_timestamp_max,2005-07-28 11:56:27.248744
+split,validation_rows,942699
+split,validation_timestamp_min,2005-07-28 11:56:27.275824
+split,validation_timestamp_max,2005-11-03 15:11:48.418354
+split,test_rows,942699
+split,test_timestamp_min,2005-11-03 15:11:48.431691
+split,test_timestamp_max,2006-01-04 08:00:05.233639
+drain3,drain_depth,4
+drain3,drain_sim_th,0.5
+drain3,drain_max_children,100
+drain3,drain_max_clusters,None
+drain3,profiling_enabled,False
+structural,IsolationForest,"{'n_estimators': 100, 'max_samples': 256, 'random_state': 42, 'n_jobs': -1}"
+structural,LocalOutlierFactor,"{'n_neighbors': 20, 'novelty': True}"
+semantic,encoder,all-MiniLM-L6-v2 dim=384
+semantic,KMeans,k=32 seed=42
+temporal,BigramMarkov,laplace_alpha=1.0
+temporal,CategoricalHMM,states=8 iter=30 oov_floor=1e-06
+temporal,windows_s,"(60, 600)"
+temporal,baseline,rows strictly before i
+fusion,calibration,train empirical CDF mid-rank
+fusion,reliability,"{'reliability_floor': 0.05, 'stability_window': 100, 'fit_split': 'train', 'n_fit_rows': 2828095}"
+fusion,threshold,"{'window': 5000, 'k': 3.0, 'min_periods': 200, 'min_scale': 0.01}"
+fusion,methods,"['structural', 'semantic', 'temporal', 'equal', 'rank', 'reliability']"
+seeds,isolation_forest,42
+seeds,kmeans,42
+seeds,hmm,42
+package,numpy,2.2.6
+package,pandas,2.3.3
+package,pyarrow,25.0.1
+package,scikit-learn,1.7.2
+package,scipy,1.15.3
+package,joblib,1.5.3
+package,hmmlearn,0.3.3
+package,drain3,0.9.11
+package,sentence-transformers,6.1.0
+package,torch,2.14.0
+package,transformers,5.17.0
+environment,os,Windows-10-10.0.26300-SP0
+environment,python,"3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]"
+environment,executed_utc,2026-12-01T05:06:37+00:00

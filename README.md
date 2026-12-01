@@ -62,36 +62,43 @@ The three scores are blended by how **reliable** each view is for that line. Fla
 
 ## 📂 Repository Structure
 
+The project is split into two independent projects. Each has its own code, environment, data, settings and commands; neither reads files, imports, databases or folders from the other.
+
+| Folder | What it is | Start it |
+|---|---|---|
+| [`application/`](application/) | The LogSight product: FastAPI backend + React dashboard + the pipeline code, its own environment and demo logs | Double-click **`application/run.bat`** (or `./run.sh`) |
+| [`research/`](research/) | The experiment: full-BGL pipeline runs, label-based evaluation, notebooks, figures, papers and reports | `research/research.bat pipeline` · `notebooks` · `dashboard` |
+
 <details>
 <summary><b>Click to expand folder layout</b></summary>
 <br>
 
 ```
-📁 engine/                     → The ML pipeline
-   ├── ingest.py               → Read and clean raw BGL lines
-   ├── parse.py                → Drain3 template mining
-   ├── features/               → Semantic, structural, temporal features
-   ├── detection/              → Scoring, fusion, threshold, severity, drift
-   ├── rca/                    → Incidents, co-occurrence, root-cause ranking
-   ├── evidence.py             → Evidence package for flagged lines
-   └── explain.py              → SHAP (structural), timing deviations, prototype examples
+📁 application/                → Self-contained app (no labels are ever read)
+   ├── run.bat / run.sh        → One click: checks packages, builds the dashboard if needed, starts the app
+   ├── launch.py               → What run.bat calls
+   ├── requirements.txt        → Pinned Python packages (Python 3.10)
+   ├── engine/                 → Pipeline code (ingest, Drain3, features, detection, RCA, SHAP)
+   ├── backend/                → FastAPI service, 22 REST endpoints, SQLite, pytest suite
+   ├── frontend/               → React dashboard (Vite + TypeScript)
+   ├── samples/                → Five 50,000-line BGL demo logs
+   ├── artifacts/              → Optional precomputed outputs for `app.cli import-artifacts`
+   ├── docs/                   → SRS, architecture, screenshots, change log
+   ├── design/                 → Product and design notes
+   └── docker-compose.yml      → Container deployment
 
-📁 backend/                    → FastAPI service
-   ├── app/api/                → 22 REST endpoints
-   ├── app/pipeline/           → Runs the engine stage by stage
-   ├── app/db/                 → SQLite tables (9)
-   ├── config/pipeline.yaml    → Every pipeline parameter
-   └── tests/                  → pytest suite
-
-📁 frontend/                   → React dashboard (Vite + TypeScript)
-
-📁 data/
-   ├── raw/samples/            → Five 50,000-line demo logs
-   └── processed/              → Full-dataset research outputs
-
-📁 research/                   → Notebooks + evaluation scripts (only place labels are read)
-📁 docs/                       → Report, SRS, architecture, screenshots
-📁 scripts/                    → make_bgl_samples.py
+📁 research/                   → Self-contained experiment (only place labels are read)
+   ├── research.bat / .sh      → setup · pipeline · notebooks · dashboard
+   ├── run_pipeline.py         → Runs all 21 stages on the full BGL log, in order
+   ├── engine/                 → Research's own pipeline code (each stage runnable)
+   ├── evaluation/             → Metrics, ablation, threshold sweep, unseen-template evaluation
+   ├── notebooks/              → EDA notebooks
+   ├── dashboard/              → Streamlit results dashboard
+   ├── data/raw/               → BGL.log + the five demo samples
+   ├── data/processed/         → Stage outputs
+   ├── results/figures/        → EDA figures
+   ├── scripts/                → make_bgl_samples.py
+   └── docs/                   → Final report, paper, review decks
 ```
 
 </details>
@@ -168,7 +175,7 @@ BGL log ─► Clean & sort ─► Drain3 ─► Learning window (first 60%)
           └───────────────┴───────────────┴───► SQLite ─► FastAPI ─► React dashboard
 ```
 
-<img src="docs/System%20Architecture%204.png" width="800"/>
+<img src="application/docs/System%20Architecture%204.png" width="800"/>
 
 ### ⚖️ Fusion, Threshold & Severity
 
@@ -266,10 +273,10 @@ Every one of the 200 most severe flagged lines gets an evidence package:
 | **Flagged Lines** | Line detail with Shapley waterfall, SHAP features and evidence |
 | **Anomaly Report** | Printable report + JSON download with run metadata |
 
-<img src="docs/screenshots/landing.png" width="800"/>
-<img src="docs/screenshots/dashboard.png" width="800"/>
-<img src="docs/screenshots/incidents-map.png" width="800"/>
-<img src="docs/screenshots/views.png" width="800"/>
+<img src="application/docs/screenshots/landing.png" width="800"/>
+<img src="application/docs/screenshots/dashboard.png" width="800"/>
+<img src="application/docs/screenshots/incidents-map.png" width="800"/>
+<img src="application/docs/screenshots/views.png" width="800"/>
 
 </details>
 
@@ -281,37 +288,36 @@ Every one of the 200 most severe flagged lines gets an evidence package:
 <summary><b>Click to expand setup steps</b></summary>
 <br>
 
-**Requirements:** Python 3.10 and Node 22
+**Requirements:** Python 3.10 and (only to rebuild the dashboard) Node 22
 
+**Application** — double-click `application/run.bat` on Windows, or:
 ```bash
-# 1. Python environment (from the project root)
-python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements.txt     # .venv/bin/python on Linux/macOS
-
-# 2. Backend (from backend/), with API docs at http://127.0.0.1:8000/docs
-../.venv/Scripts/python -m uvicorn app.main:app
-
-# 3. Frontend (from frontend/), opens at http://localhost:5173
-npm install
-npm run dev
+cd application && ./run.sh            # opens http://127.0.0.1:8000 (API docs at /docs)
 ```
+The launcher creates `application/.venv` if needed, installs any missing pinned package, rebuilds
+`frontend/dist` when the frontend sources changed, then serves the API and dashboard together.
+Upload a demo log from `application/samples/` at `/upload`.
 
 **Or with Docker** (app at http://localhost:8080):
 ```bash
-docker compose up --build
+cd application && docker compose up --build
 ```
 
-**Load the full-dataset research results instead of running the pipeline:**
+**Tests** (from `application/`):
 ```bash
-cd backend && ../.venv/Scripts/python -m app.cli import-artifacts
+.venv/Scripts/python -m pytest backend/tests     # .venv/bin/python on Linux/macOS
 ```
 
-**Tests:**
+**Research** — from `research/` (creates its own `research/.venv` on first use):
 ```bash
-python -m pytest backend/tests
+research.bat pipeline --list    # the 21 stages
+research.bat pipeline           # full BGL run + label-based evaluation (hours)
+research.bat notebooks          # JupyterLab
+research.bat dashboard          # Streamlit dashboard on data/processed
 ```
 
-Demo logs are in `data/raw/samples/`. Upload one at `/upload`.
+**Moving research results into the app** is a separate, manual integration step for later:
+when the research is final, copy the selected outputs into `application/artifacts/` and import them.
 
 </details>
 

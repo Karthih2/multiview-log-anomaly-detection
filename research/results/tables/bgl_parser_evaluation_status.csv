@@ -1,0 +1,6 @@
+metric,value
+status,unavailable
+reason,"no annotated BGL template ground truth in research/ (searched raw, processed, samples)"
+ground_truth_found,False
+accuracy_metrics_reported,False
+needed_action,user must approve downloading/adding an external annotated BGL source

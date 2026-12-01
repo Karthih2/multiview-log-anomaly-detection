@@ -1,0 +1,16 @@
+# One entry per dataset. Every stage reads paths from here; nothing else hard-codes a data location.
+# split: chronological fractions, shared by all datasets (train = learning window).
+bgl:
+  raw: data/raw/bgl/BGL.log
+  loader: bgl                 # logsight_engine.ingest.load_bgl
+  line_regex: '^(\S+)\s+(\d+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(\S+)\s+(.*)$'
+  timestamp_format: '%Y-%m-%d-%H.%M.%S.%f'
+  label_rule: first field != "-"      # anomaly; read only by evaluation, never by the detector
+  split: {train: 0.6, validation: 0.2, test: 0.2}
+thunderbird:                  # Phase 3: file not on disk yet, loader not written yet
+  raw: data/raw/thunderbird/thunderbird_5M.log.gz
+  loader: thunderbird
+  line_regex: '^(\S+)\s+(\d+)\s+(\S+)\s+(\S+)\s+(\S+\s+\d+\s+[\d:]+)\s+(\S+)\s+(.*)$'
+  timestamp_format: '%Y.%m.%d'
+  label_rule: first field != "-"
+  split: {train: 0.6, validation: 0.2, test: 0.2}
