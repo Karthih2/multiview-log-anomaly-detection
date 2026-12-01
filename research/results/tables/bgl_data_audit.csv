@@ -1,0 +1,11 @@
+metric,value
+raw_lines,4747963
+parsed_rows,4713493
+malformed_rows,34470
+removed_after_parse,0
+cleaned_rows,4713493
+timestamp_min,2005-06-03 15:42:50.363779
+timestamp_max,2006-01-04 08:00:05.233639
+duplicate_timestamps,8
+columns,"row_id,unix_ts,date,node,node_repeat,type,component,level,content,timestamp"
+malformed:empty_message,34470

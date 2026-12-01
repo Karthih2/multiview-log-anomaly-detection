@@ -1,0 +1,351 @@
+row_id,timestamp,component,level,template_id,content,method,score,threshold,prediction,true_label
+3895760,2005-11-04 08:58:56.319758,KERNEL,INFO,587,iar 00106588 dear 0245a14c,structural,0.9633163843505964,0.46949158355712944,True,False
+3895982,2005-11-04 08:59:00.858134,KERNEL,INFO,587,iar 00106588 dear 0245a11c,structural,0.9633163843505964,0.46949158355712944,True,False
+4050810,2005-11-07 04:32:56.233205,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",structural,0.6559358861707263,0.654519137440574,True,False
+4050987,2005-11-07 04:33:15.980591,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",structural,0.6559358861707263,0.654519137440574,True,False
+4051146,2005-11-07 04:33:34.252638,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",structural,0.6559358861707263,0.654519137440574,True,False
+4051254,2005-11-07 04:33:45.844893,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",structural,0.6559358861707263,0.654519137440574,True,False
+4057736,2005-11-07 16:03:23.209384,KERNEL,INFO,587,iar 001061e8 dear 0244cb2c,structural,0.9633163843505964,0.8601370241098694,True,False
+4198906,2005-11-14 21:15:56.636910,KERNEL,INFO,571,ciod: generated 1 core files for program /g/g13/ikuo/BGL/JGH_SHOCK/cpmd.x,structural,0.9633163843505964,0.8119101065558266,True,False
+4201320,2005-11-15 07:03:46.453051,KERNEL,INFO,571,ciod: generated 30 core files for program /bgl/apps/followup/SPaSM_static/SPaSM_mpi.rel2,structural,0.9633163843505964,0.9015537728400217,True,False
+4226937,2005-11-18 11:13:12.720046,APP,FATAL,1146,"ciod: Error loading -mode VN: invalid or missing program image, No such file or directory",structural,0.9966716995009008,0.6894933868911759,True,False
+4233648,2005-11-20 20:28:55.314140,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,structural,0.9633163843505964,0.8219304263824234,True,False
+4268777,2005-11-22 15:51:31.967990,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x0b): warning for torus z- wire, suppressing further interrupts of same type",structural,0.9913965938202217,0.6894933868911759,True,False
+4299566,2005-11-27 15:46:41.049670,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",structural,0.9913965938202217,0.9162693506406258,True,False
+4301620,2005-11-27 20:06:06.414195,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",structural,0.9913965938202217,0.8253195093517017,True,False
+4322041,2005-11-30 23:39:36.876808,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x0a): warning for torus z+ wire, suppressing further interrupts of same type",structural,0.9913965938202217,0.9063966835626103,True,False
+4331145,2005-12-01 06:35:29.107266,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4342817,2005-12-01 06:36:22.165344,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4343330,2005-12-01 06:36:24.068453,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4343589,2005-12-01 06:36:25.027412,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4344073,2005-12-01 06:36:27.274504,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4344091,2005-12-01 06:36:27.358545,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4383862,2005-12-01 06:42:48.111658,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4385260,2005-12-01 06:42:54.650405,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4386695,2005-12-01 06:43:33.278796,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4388779,2005-12-01 06:43:57.440195,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4389769,2005-12-01 06:44:05.943821,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4433218,2005-12-01 06:50:45.812005,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4458356,2005-12-01 08:29:22.109084,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4459487,2005-12-01 08:29:28.273892,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8654705125535034,True,False
+4473784,2005-12-01 08:30:26.951934,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4497485,2005-12-01 08:34:40.180974,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4497875,2005-12-01 08:34:43.220441,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.8569046758330254,True,False
+4598510,2005-12-02 19:17:53.244621,KERNEL,INFO,1055,"5474 ddr error(s) detected and corrected on rank 0, symbol 23 over 719 seconds",structural,0.9913965938202217,0.9162693506406258,True,False
+4600774,2005-12-03 07:59:05.277696,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,structural,0.9913965938202217,0.9162693506406258,True,False
+4614527,2005-12-04 09:03:42.651409,KERNEL,INFO,1055,"9 ddr error(s) detected and corrected on rank 0, symbol 26 over 2486 seconds",structural,0.9913965938202217,0.6565275223074187,True,False
+4615847,2005-12-04 10:36:46.833739,KERNEL,FATAL,1087,underflow exception......................0,structural,0.9872471575389088,0.8119101065558266,True,False
+4619602,2005-12-05 13:34:40.958445,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 1204 seconds,structural,0.9633163843505964,0.8451947027239186,True,False
+4621303,2005-12-05 14:26:23.840614,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 24 over 1202 seconds",structural,0.9913965938202217,0.8119101065558266,True,False
+4621895,2005-12-05 14:26:48.971986,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 1203 seconds,structural,0.9633163843505964,0.8119101065558266,True,False
+4623015,2005-12-05 18:10:39.259805,KERNEL,FATAL,1078,Special Purpose Registers:,structural,0.9872471575389088,0.8119101065558266,True,False
+4669230,2005-12-09 18:49:35.896934,KERNEL,INFO,1431,ddr: Suppressing further CE interrupts,structural,0.9913856323779788,0.6959358861707263,True,False
+4669501,2005-12-09 21:59:51.814361,KERNEL,INFO,1056,total of 10 ddr error(s) detected and corrected over 11510 seconds,structural,0.9633163843505964,0.6959358861707263,True,False
+4670402,2005-12-10 04:26:43.055208,KERNEL,INFO,1056,total of 18 ddr error(s) detected and corrected over 20609 seconds,structural,0.9633163843505964,0.6959358861707263,True,False
+4682230,2005-12-14 14:16:38.345878,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x03): warning for torus x- wire, suppressing further interrupts of same type",structural,0.9913965938202217,0.6980592236116538,True,False
+4682240,2005-12-14 14:18:24.573967,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x17): warning for tree C1 wire, suppressing further interrupts of same type",structural,0.9913965938202217,0.6980592236116538,True,False
+4686977,2005-12-15 03:34:10.192549,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 13532 seconds,structural,0.9633163843505964,0.6980592236116538,True,False
+4687287,2005-12-15 15:38:45.668538,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 500 seconds,structural,0.9633163843505964,0.6980592236116538,True,False
+4695753,2005-12-18 17:14:50.280595,KERNEL,INFO,1056,total of 3 ddr error(s) detected and corrected over 8732 seconds,structural,0.9633163843505964,0.7034536734444921,True,False
+4743535,2005-12-29 12:08:59.223613,KERNEL,INFO,1056,total of 89 ddr error(s) detected and corrected over 46156 seconds,structural,0.9633163843505964,0.6503619220712176,True,False
+4743787,2005-12-29 23:18:47.517517,KERNEL,INFO,1053,2 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 40106 seconds,structural,0.9631927145304524,0.6503619220712176,True,False
+3862687,2005-11-03 16:28:15.275530,KERNEL,INFO,587,iar 00106580 dear 045e1aac,semantic,0.9951451418711182,0.9020106821022632,True,False
+3871965,2005-11-03 16:41:54.304827,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3872349,2005-11-03 16:42:35.440799,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3873252,2005-11-03 16:44:14.319630,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3873317,2005-11-03 16:44:21.255807,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3876003,2005-11-03 16:49:12.115650,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3876966,2005-11-03 16:50:57.066951,KERNEL,INFO,587,iar 00106578 dear 045e23ac,semantic,0.9963059939641349,0.9020106821022632,True,False
+3893412,2005-11-04 07:07:00.534262,KERNEL,INFO,4,"9 ddr errors(s) detected and corrected on rank 0, symbol 8, bit 3",semantic,0.8969742883460421,0.845789798433221,True,False
+3893845,2005-11-04 08:58:18.926268,KERNEL,INFO,302,153147 floating point alignment exceptions,semantic,0.9112084282883001,0.845789798433221,True,False
+3894632,2005-11-04 08:58:34.635129,KERNEL,INFO,587,iar 00106570 dear 0245a13c,semantic,0.996255076296942,0.845789798433221,True,False
+3894661,2005-11-04 08:58:35.019147,KERNEL,INFO,587,iar 001061fc dear 02f6674c,semantic,0.9950666438008624,0.845789798433221,True,False
+3894690,2005-11-04 08:58:35.460321,KERNEL,INFO,587,iar 00105fa8 dear 0245a08c,semantic,0.9952300046497731,0.845789798433221,True,False
+3894772,2005-11-04 08:58:36.622014,KERNEL,INFO,587,iar 00106570 dear 0245a13c,semantic,0.996255076296942,0.845789798433221,True,False
+3895199,2005-11-04 08:58:45.265752,KERNEL,INFO,587,iar 001061fc dear 02f6686c,semantic,0.9941798277639188,0.8932861988723856,True,False
+3895237,2005-11-04 08:58:46.014342,KERNEL,INFO,587,iar 001061fc dear 02f6674c,semantic,0.9950666438008624,0.9067277077325904,True,False
+4226632,2005-11-18 07:58:02.844216,MONITOR,FAILURE,1132,monitor caught java.lang.IllegalStateException: while executing I2C Operation caught java.net.SocketException: Broken pipe and is stopping,semantic,0.9998437110493106,0.9898966972467332,True,False
+4260207,2005-11-21 16:40:45.556988,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x0000035c",semantic,0.969850022718473,0.9658868860487362,True,False
+4261007,2005-11-21 22:28:23.481109,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",semantic,0.9700791522208413,0.9477502422301939,True,False
+4261235,2005-11-22 04:03:35.895244,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",semantic,0.9699946430370974,0.9472643371951791,True,False
+4261414,2005-11-22 04:03:52.334407,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",semantic,0.9700791522208413,0.9495438182946472,True,False
+4261441,2005-11-22 04:03:54.700572,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",semantic,0.9699946430370974,0.9569371796209107,True,False
+4273297,2005-11-24 01:33:47.768486,KERNEL,FATAL,1184,fpr11=0x00000000 00000000 00000000 00000000,semantic,0.9962826567000048,0.9900791522208413,True,False
+4273309,2005-11-24 01:33:49.308012,KERNEL,FATAL,1110,fpr23=0xffffffff ffffffff ffffffff ffffffff,semantic,0.9997160632864172,0.9900791522208413,True,False
+4273446,2005-11-24 06:08:05.751826,KERNEL,FATAL,1240,fpr22=0xffffffff ffffffff 00000000 bff00000,semantic,0.9961822357452631,0.9900791522208413,True,False
+4284495,2005-11-25 09:07:58.625422,MMCS,INFO,13,idoproxydb has been started: $Name: V1R2M0_460_2005 $ Input parameters: -enableflush -loguserinfo db.properties BlueGene1,semantic,0.9998638659592411,0.9899914606828979,True,False
+4292545,2005-11-26 14:40:40.640352,KERNEL,FATAL,28,imprecise machine check...........1,semantic,0.9950919258370033,0.9899946430370974,True,False
+4600057,2005-12-03 07:57:30.014706,KERNEL,INFO,1415,"9008 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.",semantic,0.9941798277639188,0.9451077469816254,True,False
+4678413,2005-12-13 04:12:42.900625,KERNEL,INFO,1053,399 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 2970 seconds,semantic,0.9844870840618862,0.9394694661954426,True,False
+4678875,2005-12-13 09:47:12.011646,KERNEL,INFO,1053,2 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 9561 seconds,semantic,0.9762051840549911,0.9393969792386748,True,False
+4682460,2005-12-14 14:29:51.196079,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9392184138085885,True,False
+4682482,2005-12-14 14:29:55.003311,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9392198281882327,True,False
+4682747,2005-12-14 14:30:40.509608,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9392859504366013,True,False
+4682911,2005-12-14 14:31:08.788708,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9393870785811651,True,False
+4683346,2005-12-14 14:32:22.725927,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9394701733852646,True,False
+4683414,2005-12-14 14:32:30.810968,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.939523212621924,True,False
+4683567,2005-12-14 14:32:48.171607,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9395935780092253,True,False
+4683617,2005-12-14 14:32:53.445320,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9406573434060737,True,False
+4683636,2005-12-14 14:32:55.419737,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9427191785990217,True,False
+4683821,2005-12-14 14:33:15.590267,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9475470760352814,True,False
+4684103,2005-12-14 14:33:48.118897,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9642481518477984,True,False
+4684106,2005-12-14 14:33:48.476560,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9646080318023263,True,False
+4684158,2005-12-14 14:33:55.640647,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",semantic,0.9870927249615024,0.9715395366845881,True,False
+4696445,2005-12-18 21:32:38.029374,KERNEL,INFO,1053,1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 8333 seconds,semantic,0.9777599408789309,0.9604346204070231,True,False
+4697343,2005-12-19 19:51:39.778697,KERNEL,INFO,72,ciod: pollControlDescriptors: Detected the debugger died.,semantic,0.9858040483081367,0.9598608466122955,True,False
+4697602,2005-12-19 22:16:05.478618,KERNEL,INFO,72,ciod: pollControlDescriptors: Detected the debugger died.,semantic,0.9858040483081367,0.959951540100315,True,False
+4716474,2005-12-26 18:17:28.772669,KERNEL,FATAL,1110,fpr15=0xffffffff ffffffff ffffffff ffffffff,semantic,0.9998044620141827,0.08860324706206829,True,False
+4742853,2005-12-28 07:12:47.621285,KERNEL,FATAL,1840,r16=0x00000001 r17=0x00000000 r18=0x00000000 r19=0x00000000,semantic,0.9989837682256077,0.08860324706206829,True,False
+4742912,2005-12-28 07:12:55.452711,KERNEL,FATAL,1266,fpr11=0x00000000 00000000 00000000 3c7c0000,semantic,0.9950942242039252,0.08860324706206829,True,False
+4743736,2005-12-29 16:20:31.142334,DISCOVERY,ERROR,145,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NO,semantic,0.9864719890951329,0.08860324706206829,True,False
+4743835,2005-12-29 23:18:52.685481,KERNEL,INFO,1054,2 torus receiver y+ input pipe error(s) (dcr 0x02ee) detected and corrected over 40105 seconds,semantic,0.8816694630130884,0.08860324706206829,True,False
+3793983,2005-11-03 15:22:47.214409,KERNEL,INFO,587,iar 00106568 dear 02494bbc,temporal,0.9453521422253024,0.8192631741684775,True,False
+3794546,2005-11-03 15:22:57.922221,KERNEL,INFO,302,487476 floating point alignment exceptions,temporal,0.8241411032279089,0.7705660432434788,True,False
+3795142,2005-11-03 15:23:08.522215,KERNEL,INFO,587,iar 00106568 dear 02494bbc,temporal,0.9495182563999206,0.7777770594222142,True,False
+3832030,2005-11-03 15:43:47.756994,KERNEL,INFO,587,iar 00106568 dear 045e140c,temporal,0.8156956066421626,0.6665361253246441,True,False
+3861457,2005-11-03 16:27:26.940827,KERNEL,INFO,587,iar 00106208 dear 05bfa6ec,temporal,0.7372378462062508,0.5389260497496253,True,False
+3863318,2005-11-03 16:28:42.948772,KERNEL,INFO,302,2354412 floating point alignment exceptions,temporal,0.6239141542274923,0.5565831062959341,True,False
+3876152,2005-11-03 16:49:28.831721,KERNEL,INFO,587,iar 00106578 dear 045e23ac,temporal,0.7235540178105757,0.5316036884663823,True,False
+3876542,2005-11-03 16:50:11.725553,KERNEL,INFO,587,iar 00106578 dear 045e23ac,temporal,0.7243689951480885,0.5315176470380237,True,False
+3892772,2005-11-03 20:21:03.285008,KERNEL,INFO,571,ciod: generated 128 core files for program ./ddcMDbglV,temporal,0.6711521949109441,0.532032775890956,True,False
+3892803,2005-11-03 20:21:04.584202,KERNEL,INFO,571,ciod: generated 128 core files for program ./ddcMDbglV,temporal,0.6745870158770009,0.5320611813488113,True,False
+3892824,2005-11-03 20:43:22.403097,KERNEL,INFO,571,ciod: generated 128 core files for program ./ddcMDbglV1.1.17,temporal,0.6692848601856255,0.5320611813488113,True,False
+3894805,2005-11-04 08:58:37.283158,KERNEL,INFO,587,iar 00106570 dear 0245a25c,temporal,0.7415646692679466,0.5631748469552825,True,False
+3925392,2005-11-04 09:42:03.964927,KERNEL,INFO,587,iar 0010684c dear 02f694ec,temporal,0.7598317949008079,0.5552840330799823,True,False
+3946296,2005-11-04 10:00:03.926615,KERNEL,INFO,587,iar 00106704 dear 0245d54c,temporal,0.747482787294392,0.5641748559071272,True,False
+3956189,2005-11-04 10:05:50.848948,KERNEL,INFO,587,iar 00106390 dear 02f67cfc,temporal,0.7393696109925586,0.5551627824088889,True,False
+3977747,2005-11-04 10:41:25.148095,KERNEL,INFO,587,iar 001066fc dear 0246ab5c,temporal,0.8941958573998869,0.8920414284055754,True,False
+4009014,2005-11-04 14:04:58.702478,KERNEL,INFO,587,iar 001007b8 dear 065b4c7c,temporal,0.8615615812057232,0.7935736001148004,True,False
+4009064,2005-11-04 14:04:59.427585,KERNEL,INFO,587,iar 001007b8 dear 065b4c7c,temporal,0.8693582311296709,0.795055899448215,True,False
+4019098,2005-11-04 14:19:36.705516,KERNEL,INFO,587,iar 00106678 dear 025252ac,temporal,0.7833169795686966,0.7800306638214064,True,False
+4019300,2005-11-04 14:19:39.888651,KERNEL,INFO,587,iar 00106678 dear 025252ac,temporal,0.8390552651166244,0.7848944796880352,True,False
+4024808,2005-11-04 15:30:20.261912,KERNEL,INFO,587,iar 001061f8 dear 0246542c,temporal,0.8589995503451381,0.7913809412460804,True,False
+4029868,2005-11-04 15:34:09.532479,KERNEL,INFO,587,iar 0010653c dear 0245a60c,temporal,0.82399995992591,0.784036128041432,True,False
+4059026,2005-11-07 16:03:43.340057,KERNEL,INFO,587,iar 00105fcc dear 0244c94c,temporal,0.7843059845349373,0.7806026919887771,True,False
+4064492,2005-11-07 16:13:31.239238,KERNEL,INFO,587,iar 00105e74 dear 0245901c,temporal,0.8892141176304191,0.8293235471698559,True,False
+4075114,2005-11-08 09:13:57.884682,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/BGL-demo/SPaSM_mpi,temporal,0.6829922615753713,0.6202851855872358,True,False
+4075132,2005-11-08 09:13:59.691036,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/BGL-demo/SPaSM_mpi,temporal,0.684103492515869,0.6235039477928899,True,False
+4097976,2005-11-08 11:27:45.627932,KERNEL,INFO,587,iar 001061b4 dear 0247017c,temporal,0.8434716655557893,0.7844454237864475,True,False
+4104386,2005-11-08 13:13:00.032164,KERNEL,INFO,587,iar 00106200 dear 024701cc,temporal,0.798586327545574,0.7822458910562294,True,False
+4104450,2005-11-08 13:13:01.085343,KERNEL,INFO,587,iar 00106200 dear 0247016c,temporal,0.8410825426067134,0.7849886832655906,True,False
+4108902,2005-11-08 14:34:41.901967,KERNEL,INFO,587,iar 001061b4 dear 0247017c,temporal,0.7802479525381337,0.7789995221282643,True,False
+4109005,2005-11-08 14:34:43.276291,KERNEL,INFO,587,iar 001061b4 dear 024701ac,temporal,0.786066828259541,0.7811948455998355,True,False
+4131839,2005-11-09 16:10:20.645647,KERNEL,INFO,587,iar 00106b90 dear 0246df1c,temporal,0.8909405447836795,0.8453435866840869,True,False
+4141677,2005-11-09 16:28:05.047835,KERNEL,INFO,587,iar 00106274 dear 024757cc,temporal,0.7816475401286024,0.7795040136676221,True,False
+4188509,2005-11-11 07:24:56.797128,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 656 out of 1024 #ofDirtyDblWord: 1717 out of 4096,temporal,0.6779382116465914,0.6621164278133042,True,False
+4194503,2005-11-13 06:50:03.244784,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,temporal,0.6873146057681937,0.565271257389397,True,False
+4216145,2005-11-17 05:33:47.852722,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001b0",temporal,0.7140860426070081,0.7128444290178841,True,False
+4230367,2005-11-20 01:12:51.838994,KERNEL,INFO,4,"4 ddr errors(s) detected and corrected on rank 0, symbol 16, bit 0",temporal,0.6452674562441031,0.6344479489255723,True,False
+4261739,2005-11-22 04:04:23.037560,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",temporal,0.7236113001861678,0.7158631993149687,True,False
+4314725,2005-11-30 02:53:34.748989,KERNEL,INFO,1055,"3 ddr error(s) detected and corrected on rank 0, symbol 22 over 4734 seconds",temporal,0.6762588126165022,0.584483447550383,True,False
+4315701,2005-11-30 04:56:17.024648,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",temporal,0.6914960423889579,0.6746734289336106,True,False
+4346369,2005-12-01 06:38:04.720769,KERNEL,INFO,1415,"10737 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.",temporal,0.8059845349372399,0.7827045529764732,True,False
+4457339,2005-12-01 08:29:16.659005,KERNEL,INFO,1415,"10722 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.",temporal,0.7906747592755311,0.7819043438132972,True,False
+4539864,2005-12-01 08:40:59.133302,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,temporal,0.8573892201876764,0.7856126764600668,True,False
+4619686,2005-12-05 13:34:43.374931,KERNEL,INFO,1055,"2 ddr error(s) detected and corrected on rank 0, symbol 2 over 1202 seconds",temporal,0.7240679680138044,0.6679281368848404,True,False
+4619831,2005-12-05 13:34:45.241781,KERNEL,INFO,1055,"4 ddr error(s) detected and corrected on rank 0, symbol 13 over 1204 seconds",temporal,0.7284065186400505,0.6430819801197156,True,False
+4621447,2005-12-05 14:26:34.945687,KERNEL,INFO,1055,"69 ddr error(s) detected and corrected on rank 0, symbol 0 over 1215 seconds",temporal,0.6998980468006438,0.6858629881304081,True,False
+4653198,2005-12-09 00:03:25.166358,KERNEL,INFO,1055,"7 ddr error(s) detected and corrected on rank 0, symbol 31 over 1225 seconds",temporal,0.6708459817179645,0.6341701392633557,True,False
+4656622,2005-12-09 12:12:21.890520,APP,FATAL,570,"ciod: Error loading /p/gb1/stella/UMT2K/1368/umt2k_DD: invalid or missing program image, Permission denied",temporal,0.7177093885931459,0.7126767744423955,True,False
+4656715,2005-12-09 12:12:31.458603,APP,FATAL,570,"ciod: Error loading /bgl/apps/SWL/stability/MDCASK/WORK/1288/inferno: invalid or missing program image, Permission denied",temporal,0.7140860426070081,0.7126767744423955,True,False
+4742666,2005-12-28 06:28:14.533297,KERNEL,FATAL,26,i-cache parity error..............0,temporal,0.6575371996579559,0.5361321195598686,True,False
+3856637,2005-11-03 16:19:39.193407,KERNEL,INFO,302,1667166 floating point alignment exceptions,equal,0.6312899279864674,0.6278260965223744,True,False
+3877061,2005-11-03 16:51:07.747531,KERNEL,INFO,587,iar 00106578 dear 045e23ac,equal,0.8945353379807491,0.6279035141637354,True,False
+3892720,2005-11-03 20:18:09.346475,APP,FATAL,10,"ciod: Error loading ./ddcMDbglV: invalid or missing program image, No such file or directory",equal,0.7038646941570995,0.6090571214899075,True,False
+3905101,2005-11-04 09:30:39.562333,KERNEL,INFO,587,iar 0010681c dear 02f692dc,equal,0.900324374220495,0.6832779061288015,True,False
+3925372,2005-11-04 09:42:03.701461,KERNEL,INFO,587,iar 0010684c dear 02f694ec,equal,0.9052421918877077,0.7276899990118987,True,False
+3977559,2005-11-04 10:41:22.266145,KERNEL,INFO,587,iar 001066c8 dear 0246ab7c,equal,0.939912939039648,0.9222080430662887,True,False
+3977686,2005-11-04 10:41:24.219340,KERNEL,INFO,587,iar 00106378 dear 02f76f5c,equal,0.9493030251419733,0.9280829097246656,True,False
+3987930,2005-11-04 11:12:08.260661,KERNEL,INFO,587,iar 00106988 dear 02f7bd6c,equal,0.9495068726082004,0.9315799886771053,True,False
+4008991,2005-11-04 14:04:58.403221,KERNEL,INFO,587,iar 001007b8 dear 065b4c7c,equal,0.9383866073177253,0.9220632066618852,True,False
+4030056,2005-11-04 15:34:12.210853,KERNEL,INFO,587,iar 00106570 dear 0245a61c,equal,0.9487980130323298,0.926350252464802,True,False
+4055010,2005-11-07 07:32:00.774307,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 0 out of 1024 #ofDirtyDblWord: 0 out of 4096,equal,0.8827379187914284,0.7420834353356434,True,False
+4055748,2005-11-07 08:01:00.445396,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 222 out of 1024 #ofDirtyDblWord: 613 out of 4096,equal,0.8818039371221813,0.7490568471984773,True,False
+4056722,2005-11-07 12:30:01.329290,MONITOR,FAILURE,998,Temperature Over Limit on link card,equal,0.7727386868781517,0.7062575530033862,True,False
+4064295,2005-11-07 16:13:27.818970,KERNEL,INFO,587,iar 00105e88 dear 02f66d3c,equal,0.9272868898204151,0.9215735464646304,True,False
+4077624,2005-11-08 10:09:36.779772,KERNEL,INFO,587,iar 001061e8 dear 0247018c,equal,0.9492525592905,0.930194604821345,True,False
+4077672,2005-11-08 10:09:37.473774,KERNEL,INFO,587,iar 001061e8 dear 0247015c,equal,0.9510995230201091,0.9458350722914969,True,False
+4087863,2005-11-08 10:25:13.764499,KERNEL,INFO,587,iar 001061e8 dear 0247015c,equal,0.9492401048919659,0.9274572080617282,True,False
+4092949,2005-11-08 11:19:06.579977,KERNEL,INFO,587,iar 00105e74 dear 024701cc,equal,0.9441726380007273,0.9230265367087505,True,False
+4119985,2005-11-09 15:38:38.536892,KERNEL,INFO,587,iar 00106ba8 dear 0246dc8c,equal,0.8947694374560339,0.8620192078511428,True,False
+4131753,2005-11-09 16:10:19.153950,KERNEL,INFO,587,iar 00106b90 dear 0246de5c,equal,0.9424338939580649,0.9227334458158034,True,False
+4131770,2005-11-09 16:10:19.445576,KERNEL,INFO,587,iar 001067b4 dear 0246de9c,equal,0.9438712572715321,0.9228744712528321,True,False
+4152786,2005-11-09 16:51:12.274456,KERNEL,INFO,587,iar 00106274 dear 0244a0bc,equal,0.9499231520393292,0.9354532185937487,True,False
+4167798,2005-11-10 04:07:33.747067,KERNEL,INFO,7,total of 7 ddr error(s) detected and corrected,equal,0.6850658894650522,0.6840178117248537,True,False
+4168544,2005-11-10 05:17:09.342888,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 265 out of 1024 #ofDirtyDblWord: 630 out of 4096,equal,0.8823403798905859,0.6863504380294471,True,False
+4176781,2005-11-10 23:03:39.198752,KERNEL,INFO,587,iar 00106274 dear 0246f46c,equal,0.9496049755518586,0.9286328833071963,True,False
+4187834,2005-11-11 07:11:24.484111,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 208 out of 1024 #ofDirtyDblWord: 625 out of 4096,equal,0.8802480998693468,0.7480599694101114,True,False
+4197715,2005-11-14 17:24:50.959365,APP,FATAL,16,ciod: LOGIN chdir(/p/gb1/cjmundy/BGL/NM/112) failed: No such file or directory,equal,0.7081941102481432,0.6959316487227072,True,False
+4223056,2005-11-18 06:23:03.247916,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 767 seconds,equal,0.8622167041771934,0.8254902727965095,True,False
+4233780,2005-11-20 20:29:11.536581,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,equal,0.8901300757812827,0.8647370727114895,True,False
+4258126,2005-11-21 14:19:51.373483,KERNEL,INFO,1057,1 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 251 seconds,equal,0.8669933687203262,0.7919450823885965,True,False
+4265027,2005-11-22 08:00:54.474902,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",equal,0.7638514029172758,0.7358578896473498,True,False
+4268718,2005-11-22 15:42:59.371468,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x0b): warning for torus z- wire, suppressing further interrupts of same type",equal,0.8838113150764423,0.8068702496635447,True,False
+4268905,2005-11-22 17:29:50.212491,HARDWARE,WARNING,1116,EndServiceAction is restarting the Node cards in Midplane R47-M1 as part of Service Action 601,equal,0.8886503105447305,0.8073115920296564,True,False
+4281084,2005-11-24 22:39:35.287980,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f8",equal,0.884272992165319,0.7792612400455665,True,False
+4285693,2005-11-25 09:51:08.886671,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",equal,0.8801977715270054,0.778955527778711,True,False
+4285697,2005-11-25 09:51:09.712981,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",equal,0.880315813294815,0.7789574234403174,True,False
+4322171,2005-11-30 23:48:52.012954,KERNEL,INFO,1054,2 torus receiver x+ input pipe error(s) (dcr 0x02ec) detected and corrected over 10029 seconds,equal,0.8408716625305884,0.7421850554682372,True,False
+4539859,2005-12-01 08:40:59.110426,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,equal,0.9477246363914776,0.9351620875703333,True,False
+4611113,2005-12-04 07:04:52.918622,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,equal,0.8932703521864247,0.7422400411702341,True,False
+4611131,2005-12-04 07:04:55.092645,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,equal,0.894225569194497,0.7479221905735132,True,False
+4611369,2005-12-04 07:05:08.014940,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,equal,0.9037648134168054,0.8396289001803529,True,False
+4616951,2005-12-04 11:16:36.675277,KERNEL,INFO,571,ciod: generated 64 core files for program /g/g23/antypas1/bgl_F3/12.3.2005/FLASH3/StirTurbDirect/flash3,equal,0.8751356085594327,0.853437296332769,True,False
+4620819,2005-12-05 13:50:39.335571,KERNEL,INFO,1055,"17 ddr error(s) detected and corrected on rank 0, symbol 9 over 423 seconds",equal,0.8642898704290737,0.7168019253203619,True,False
+4626370,2005-12-06 06:01:49.363031,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x16): warning for tree C0 wire, suppressing further interrupts of same type",equal,0.8856087951626644,0.8195708387271291,True,False
+4626707,2005-12-06 09:35:12.592107,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 3203 seconds,equal,0.8542200963310402,0.8271139605399866,True,False
+4654820,2005-12-09 04:13:45.389635,KERNEL,INFO,1055,"2 ddr error(s) detected and corrected on rank 0, symbol 11 over 9108 seconds",equal,0.858369552256515,0.7473022854803523,True,False
+4654939,2005-12-09 05:57:30.139894,KERNEL,INFO,1056,total of 30 ddr error(s) detected and corrected over 5946 seconds,equal,0.8586638414433273,0.7478655076964845,True,False
+4684843,2005-12-14 17:34:45.875164,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 9787 seconds,equal,0.8574175176026421,0.8120946745738349,True,False
+4693738,2005-12-17 23:14:51.535289,KERNEL,INFO,1054,4 torus receiver x+ input pipe error(s) (dcr 0x02ec) detected and corrected over 3344 seconds,equal,0.8476682085369206,0.8387345897699886,True,False
+4705712,2005-12-26 07:36:43.429494,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 0 over 60525 seconds",equal,0.8529578410751957,0.8050837964856987,True,False
+3792509,2005-11-03 15:22:18.011320,KERNEL,INFO,302,487476 floating point alignment exceptions,rank,0.645208523758926,0.640283490759681,True,False
+3792730,2005-11-03 15:22:22.461350,KERNEL,INFO,587,iar 00106568 dear 02494bbc,rank,0.9999989392152668,0.7996009289999099,True,False
+3793884,2005-11-03 15:22:45.340842,KERNEL,INFO,587,iar 00106568 dear 02494bbc,rank,0.9999992928101779,0.7867560980624766,True,False
+3794375,2005-11-03 15:22:54.764439,KERNEL,INFO,587,iar 00106568 dear 02494bbc,rank,0.9999992928101779,0.7693617580738981,True,False
+3795286,2005-11-03 15:23:10.887407,KERNEL,INFO,587,iar 00106568 dear 02494bbc,rank,0.999999646405089,0.8240517211585889,True,False
+3795378,2005-11-03 15:23:12.678434,KERNEL,INFO,587,iar 00106568 dear 02494bbc,rank,0.999999646405089,0.8256497597852971,True,False
+3834435,2005-11-03 15:45:05.127629,KERNEL,INFO,587,iar 001061f4 dear 05bfa04c,rank,0.9999982320254447,0.9335734474266247,True,False
+3857921,2005-11-03 16:21:53.375643,KERNEL,INFO,587,iar 00106580 dear 045e1aac,rank,0.9999915137221345,0.6541293344106192,True,False
+3858149,2005-11-03 16:22:19.168919,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.65429909532742,0.6541710586101245,True,False
+3860012,2005-11-03 16:25:42.505233,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.7386417358681374,0.6518322050709047,True,False
+3860487,2005-11-03 16:26:31.549201,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.6570184169909427,0.6519877868317719,True,False
+3869141,2005-11-03 16:36:51.226540,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.7385642985826149,0.6514926500701005,True,False
+3872189,2005-11-03 16:42:17.756298,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.6545229209061223,0.6524200566105453,True,False
+3872581,2005-11-03 16:43:02.060617,KERNEL,INFO,587,iar 00106578 dear 045e23ac,rank,0.9999915137221345,0.6515571082300984,True,False
+3875311,2005-11-03 16:47:55.025831,KERNEL,INFO,302,1667166 floating point alignment exceptions,rank,0.7049796771324867,0.6524200566105453,True,False
+3875537,2005-11-03 16:48:20.553304,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.6539882854005965,0.6539638519922422,True,False
+3876092,2005-11-03 16:49:22.238458,KERNEL,INFO,302,1667166 floating point alignment exceptions,rank,0.705462864578453,0.6881222609919396,True,False
+3876567,2005-11-03 16:50:14.053260,KERNEL,INFO,302,2354412 floating point alignment exceptions,rank,0.6552085414386716,0.6511589603602426,True,False
+3882828,2005-11-03 17:21:10.143297,KERNEL,INFO,302,37500 floating point alignment exceptions,rank,0.6488123630924704,0.5780954670900377,True,False
+3915650,2005-11-04 09:38:58.560175,KERNEL,INFO,587,iar 00106a5c dear 0245cd1c,rank,0.9999968176458004,0.9713314556972096,True,False
+3966725,2005-11-04 10:14:18.523388,KERNEL,INFO,587,iar 00106570 dear 0245a0dc,rank,0.9999954032661562,0.9248590467788387,True,False
+4050109,2005-11-07 04:31:37.995921,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",rank,0.9806572975801732,0.9472838505778621,True,False
+4050413,2005-11-07 04:32:11.469316,APP,FATAL,570,"ciod: Error loading /bgl/apps/followup/RAPTOR/pre-study/raptor.newcomp.r1: invalid or missing program image, Permission denied",rank,0.9869516405919886,0.972050536279722,True,False
+4054818,2005-11-07 07:31:39.584363,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 0 out of 1024 #ofDirtyDblWord: 0 out of 4096,rank,0.998273042454373,0.9545694955791797,True,False
+4157211,2005-11-09 18:46:07.658828,KERNEL,INFO,587,iar 00113880 dear 0fee9d0c,rank,0.9999950496712451,0.5141263916169718,True,False
+4169841,2005-11-10 06:05:08.911952,KERNEL,INFO,996,L1 DCACHE summary averages: #ofDirtyLines: 324 out of 1024 #ofDirtyDblWord: 1000 out of 4096,rank,0.998637598807678,0.9342479198895369,True,False
+4233446,2005-11-20 20:28:31.762738,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,rank,0.9984657516809018,0.9330572678428412,True,False
+4265145,2005-11-22 08:01:19.024181,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",rank,0.9808188904545285,0.950101437045078,True,False
+4280698,2005-11-24 22:38:13.858679,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",rank,0.9980573495586251,0.991770396680451,True,False
+4280932,2005-11-24 22:39:04.469920,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f8",rank,0.9984067013307545,0.9918549058641948,True,False
+4283683,2005-11-25 08:59:38.100171,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",rank,0.9983607339923164,0.9916756332442863,True,False
+4283772,2005-11-25 08:59:55.934762,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",rank,0.9983911431546677,0.991741401897744,True,False
+4291641,2005-11-26 05:28:35.693304,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",rank,0.9981301901103039,0.9961275078100277,True,False
+4312135,2005-11-29 18:09:52.170048,KERNEL,INFO,1053,1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 625 seconds,rank,0.995702407450952,0.9912601592237884,True,False
+4321770,2005-11-30 21:03:18.226326,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x03): warning for torus x- wire, suppressing further interrupts of same type",rank,0.9983027444269023,0.9737204372554671,True,False
+4321786,2005-11-30 21:03:45.474505,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x02): warning for torus x+ wire, suppressing further interrupts of same type",rank,0.998409530090043,0.9737204372554671,True,False
+4321866,2005-11-30 21:08:49.761928,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x03): warning for torus x- wire, suppressing further interrupts of same type",rank,0.9981110959851066,0.9737204372554671,True,False
+4610531,2005-12-04 06:45:31.496122,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 374 seconds,rank,0.9815922025250212,0.9552112132725387,True,False
+4611371,2005-12-04 07:05:08.065803,KERNEL,INFO,1414,0 microseconds spent in the rbs signal handler during 0 calls. 0 microseconds was the maximum time for a single instance of a correctable ddr.,rank,0.9999918673170456,0.9872021761291612,True,False
+4615426,2005-12-04 10:31:21.421641,KERNEL,FATAL,222,symbol................0,rank,0.9985492000799124,0.963753441910544,True,False
+4621616,2005-12-05 14:26:42.173448,KERNEL,INFO,1053,1 tree receiver 1 in re-synch state event(s) (dcr 0x0185) detected over 1202 seconds,rank,0.9996135207622092,0.9347175025945026,True,False
+4622822,2005-12-05 17:59:22.025493,KERNEL,INFO,1054,1 torus receiver x+ input pipe error(s) (dcr 0x02ec) detected and corrected over 3013 seconds,rank,0.9638866445434118,0.9341934877718041,True,False
+4652913,2005-12-08 23:16:59.770550,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 1228 seconds,rank,0.9838884478774581,0.968162986038305,True,False
+4654587,2005-12-09 00:49:45.468219,KERNEL,INFO,1055,"4 ddr error(s) detected and corrected on rank 0, symbol 2 over 591 seconds",rank,0.9838166681105126,0.9713938711394066,True,False
+4668791,2005-12-09 12:57:26.776152,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 12 over 4984 seconds",rank,0.9798256423493553,0.972027424821302,True,False
+4677906,2005-12-12 22:43:31.894632,KERNEL,INFO,1056,total of 2 ddr error(s) detected and corrected over 3368 seconds,rank,0.9893384062416574,0.9886617670198491,True,False
+4707705,2005-12-26 13:05:42.506473,KERNEL,INFO,571,ciod: generated 64 core files for program /g/g12/rfisher/FLASH3/object/flash3,rank,0.9984721163893009,0.9891689989197676,True,False
+4742660,2005-12-28 06:28:13.778954,KERNEL,FATAL,1065,Machine Check Status Register: 0x91800000,rank,0.9710458807076848,0.674190895284635,True,False
+4742724,2005-12-28 06:28:22.229161,KERNEL,FATAL,1095,minus denormalized number................0,rank,0.9985506144595567,0.6745787889020701,True,False
+4742749,2005-12-28 06:28:25.723675,KERNEL,FATAL,1184,fpr4=0x00000000 00000000 00000000 00000000,rank,0.9890671989448728,0.6752028839200946,True,False
+3843426,2005-11-03 15:49:33.246137,KERNEL,INFO,587,iar 00106534 dear 045e145c,reliability,0.9288551794691802,0.9162268490654664,True,False
+3844164,2005-11-03 15:49:40.905764,KERNEL,INFO,587,iar 00106534 dear 045e145c,reliability,0.9561331571174744,0.9307817488386212,True,False
+3844519,2005-11-03 15:49:44.762149,KERNEL,INFO,587,iar 00106580 dear 045e142c,reliability,0.9614710467647454,0.9390766363227554,True,False
+3844528,2005-11-03 15:49:44.864726,KERNEL,INFO,587,iar 00106580 dear 045e142c,reliability,0.9616407353441947,0.9392877543471887,True,False
+3844799,2005-11-03 15:49:47.850766,KERNEL,INFO,587,iar 00106580 dear 045e142c,reliability,0.9717379005259165,0.9478002646303335,True,False
+3844939,2005-11-03 15:49:49.280988,KERNEL,INFO,587,iar 00106534 dear 045e145c,reliability,0.9757483166701476,0.9495437800264178,True,False
+3860359,2005-11-03 16:26:18.478562,KERNEL,INFO,587,iar 00106208 dear 05bfa6ec,reliability,0.8384800334880002,0.7396443400685174,True,False
+3872854,2005-11-03 16:43:31.674191,KERNEL,INFO,302,2354412 floating point alignment exceptions,reliability,0.6679185422910114,0.6638798356303,True,False
+3874149,2005-11-03 16:45:49.971773,KERNEL,INFO,587,iar 00106578 dear 045e23ac,reliability,0.8222508810912674,0.6642303448543669,True,False
+3893453,2005-11-04 07:07:05.469465,KERNEL,INFO,12,1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected,reliability,0.7222316824898735,0.6510627075180963,True,False
+3895033,2005-11-04 08:58:41.915044,KERNEL,INFO,587,iar 001061fc dear 02f6674c,reliability,0.8107316418207058,0.675433943114585,True,False
+3896284,2005-11-04 08:59:07.099345,KERNEL,INFO,587,iar 00105fd4 dear 0245a09c,reliability,0.9582891577551187,0.7228059862780185,True,False
+3963961,2005-11-04 10:08:17.894364,KERNEL,INFO,587,iar 0010671c dear 0245b78c,reliability,0.9848552404818043,0.9831594647143621,True,False
+3998728,2005-11-04 13:32:40.683487,KERNEL,INFO,587,iar 00106678 dear 0252526c,reliability,0.868948594323747,0.8609072385679469,True,False
+3999579,2005-11-04 13:32:54.603282,KERNEL,INFO,587,iar 001066c4 dear 0252522c,reliability,0.9562508882791937,0.8731931522265967,True,False
+3999587,2005-11-04 13:32:54.727556,KERNEL,INFO,587,iar 001066c4 dear 0252525c,reliability,0.9563345556142004,0.8736131952510532,True,False
+4000093,2005-11-04 13:33:03.148135,KERNEL,INFO,587,iar 00106678 dear 0252526c,reliability,0.95631866163496,0.9047562013860457,True,False
+4000299,2005-11-04 13:33:06.123476,KERNEL,INFO,587,iar 00106678 dear 0252529c,reliability,0.9595887635713416,0.9515732812184121,True,False
+4194435,2005-11-13 06:49:55.051200,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8528558615677921,0.7857214368868687,True,False
+4197821,2005-11-14 17:41:59.425630,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/BGL-demo/SPaSM_mpi,reliability,0.9429293172524799,0.764125176957047,True,False
+4217620,2005-11-17 05:41:37.709424,KERNEL,FATAL,1117,Target=ido://FF:F2:9F:16:D5:01:00:0D:60:E9:2A:FE/JTAG/0 Message=Invalid JtagId = ffffffff Run environmental monitor to diagnose possible hardware failure.,reliability,0.8909345488915245,0.8858306390837846,True,False
+4220170,2005-11-17 15:49:57.847139,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g23/baker59/bgl/ulriketests/llap_ij,reliability,0.9351700565187359,0.8563246670291234,True,False
+4233401,2005-11-20 20:28:26.999242,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.9265521487714242,0.8470488282034181,True,False
+4233562,2005-11-20 20:28:44.562576,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8761248497063314,0.8481361155362694,True,False
+4233799,2005-11-20 20:29:13.768228,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8839682649087138,0.850568527206611,True,False
+4234034,2005-11-20 21:03:00.534934,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.9355195900067299,0.8564522581015731,True,False
+4234216,2005-11-20 21:03:21.001400,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8764415273073297,0.8612267807401746,True,False
+4234313,2005-11-20 21:03:31.775078,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8695468632181125,0.8645182530370099,True,False
+4234462,2005-11-20 21:03:49.039298,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8900101919469394,0.8694774737255977,True,False
+4234544,2005-11-20 21:03:57.950976,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g90/glosli/src/ddcMD/ddcMD1.1.18a/bin/ddcMDbglV,reliability,0.8887597470353827,0.8725967768447618,True,False
+4240345,2005-11-21 06:44:25.152495,KERNEL,INFO,1172,MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4),reliability,0.8440426978095388,0.8331584712586223,True,False
+4253717,2005-11-21 07:44:58.323135,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 16 over 157 seconds",reliability,0.8449660475597253,0.7997258797571425,True,False
+4262019,2005-11-22 04:04:49.006965,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",reliability,0.7802434684063456,0.7789465579967692,True,False
+4275390,2005-11-24 09:36:40.047867,KERNEL,FATAL,1251,fpr12=0xa3205913 c08fbc1d 93697062 3fd219f0,reliability,0.9077037942738742,0.7960247072980169,True,False
+4321907,2005-11-30 21:19:50.045299,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x02): warning for torus x+ wire, suppressing further interrupts of same type",reliability,0.8655640363826855,0.8056736443433015,True,False
+4321957,2005-11-30 21:54:05.194616,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x07): warning for torus y- wire, suppressing further interrupts of same type",reliability,0.8703818654865716,0.8057899794945617,True,False
+4322036,2005-11-30 23:38:26.547920,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x06): warning for torus y+ wire, suppressing further interrupts of same type",reliability,0.8711323620454378,0.8067025698013954,True,False
+4323487,2005-12-01 05:47:53.778603,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 374 seconds,reliability,0.8459173303291333,0.8058710331132501,True,False
+4680692,2005-12-13 23:35:50.034579,KERNEL,INFO,1057,3 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 48 seconds,reliability,0.8798734294026246,0.8764266871185402,True,False
+4682013,2005-12-14 12:35:35.466779,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 382 seconds,reliability,0.8475622944441736,0.7986903919221592,True,False
+4682382,2005-12-14 14:29:37.312696,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",reliability,0.8294125776250437,0.8002618487358946,True,False
+4684504,2005-12-14 14:55:36.196288,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x17): warning for tree C1 wire, suppressing further interrupts of same type",reliability,0.923384193947513,0.8967226436526531,True,False
+4691760,2005-12-16 08:01:14.333113,HARDWARE,WARNING,1112,"PrepareForService shutting down Node card(mLctn(R35-M1-N5), mCardSernum(203231503833343000000000594c31304b34333432303534), mLp(FF:F2:9F:16:CC:57:00:0D:60:E9:33:A8), mIp(10.3.1.129), mType(4)) as part of Service Action 683",reliability,0.9066741577851682,0.8249943298887052,True,False
+4691889,2005-12-16 09:04:18.682910,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 28 over 612 seconds",reliability,0.8500966145074522,0.8277564559747728,True,False
+4693479,2005-12-17 13:24:03.166350,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 1 over 127 seconds",reliability,0.860362868723989,0.8219688837226954,True,False
+4694089,2005-12-18 01:59:43.349341,KERNEL,INFO,1054,2 torus receiver y- input pipe error(s) (dcr 0x02ef) detected and corrected over 7757 seconds,reliability,0.8304765711818016,0.8252059076485756,True,False
+4698112,2005-12-20 08:08:56.211850,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/SPaSM_static/SPaSM_mpi,reliability,0.9345576048843486,0.8787072779135714,True,False
+4698627,2005-12-20 08:10:41.273177,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/SPaSM_static/SPaSM_mpi,reliability,0.9344096858214544,0.8955015088136355,True,False
+4699337,2005-12-20 08:13:34.622223,KERNEL,INFO,571,ciod: generated 128 core files for program /g/g24/germann2/SPaSM_static/SPaSM_mpi,reliability,0.93512408122807,0.9187692905920581,True,False
+4743232,2005-12-28 10:20:40.562784,KERNEL,INFO,1054,1 torus receiver y- input pipe error(s) (dcr 0x02ef) detected and corrected over 30114 seconds,reliability,0.8363576038400728,0.40132299339143684,True,False
+3860413,2005-11-03 16:26:23.948497,KERNEL,INFO,587,iar 00106580 dear 045e1aac,static,0.9951451418711182,0.9342763431921489,True,False
+3860685,2005-11-03 16:26:51.816716,KERNEL,INFO,302,1667166 floating point alignment exceptions,static,0.9525168001782118,0.9020106821022632,True,False
+3870920,2005-11-03 16:40:01.635040,KERNEL,INFO,587,iar 00106578 dear 045e23ac,static,0.9963059939641349,0.9020106821022632,True,False
+3874116,2005-11-03 16:45:46.634512,KERNEL,INFO,587,iar 00106578 dear 045e23ac,static,0.9963059939641349,0.9020106821022632,True,False
+3874821,2005-11-03 16:46:58.911400,KERNEL,INFO,587,iar 00106578 dear 045e23ac,static,0.9963059939641349,0.9020106821022632,True,False
+3875603,2005-11-03 16:48:28.013506,KERNEL,INFO,587,iar 00106578 dear 045e23ac,static,0.9963059939641349,0.9020106821022632,True,False
+3892713,2005-11-03 20:18:08.951882,APP,FATAL,10,"ciod: Error loading ./ddcMDbglV: invalid or missing program image, No such file or directory",static,0.9760863761648743,0.845789798433221,True,False
+3892947,2005-11-04 04:20:19.871890,KERNEL,INFO,4,"6 ddr errors(s) detected and corrected on rank 0, symbol 28, bit 3",static,0.8648701687885308,0.845789798433221,True,False
+3894841,2005-11-04 08:58:37.984105,KERNEL,INFO,587,iar 001061fc dear 02f6674c,static,0.9950666438008624,0.845789798433221,True,False
+3894930,2005-11-04 08:58:39.910859,KERNEL,INFO,587,iar 00106570 dear 0245a25c,static,0.9960871187141874,0.845789798433221,True,False
+3894980,2005-11-04 08:58:40.890553,KERNEL,INFO,587,iar 00105fa8 dear 0245a08c,static,0.9952300046497731,0.845789798433221,True,False
+4226743,2005-11-18 07:58:04.308151,MONITOR,FAILURE,1132,monitor caught java.lang.IllegalStateException: while executing CONTROL Operation caught java.net.SocketException: Broken pipe and is stopping,static,0.999840528695111,0.9898966972467332,True,False
+4260984,2005-11-21 22:28:18.658534,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f5",static,0.9699946430370974,0.9477467062810833,True,False
+4261015,2005-11-21 22:28:25.031047,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",static,0.9700791522208413,0.947750595825105,True,False
+4261332,2005-11-22 04:03:44.771572,KERNEL,INFO,1111,"ciod: Received signal 15, code=0, errno=0, address=0x000001f2",static,0.9700791522208413,0.9473771339718079,True,False
+4273407,2005-11-24 06:08:00.031213,KERNEL,FATAL,1098,plus normalized number...................1,static,0.9993295840486264,0.9900791522208413,True,False
+4274779,2005-11-24 09:15:02.745977,KERNEL,INFO,1052,"critical input interrupt (unit=0x0b bit=0x0b): warning for torus z- wire, suppressing further interrupts of same type",static,0.9928287416087508,0.9900791522208413,True,False
+4294173,2005-11-26 16:40:06.861290,KERNEL,FATAL,1243,fpr27=0xffffffff ffffffff 211a6973 3eda90b7,static,0.999276544811967,0.9899914606828979,True,False
+4309030,2005-11-29 15:25:36.816983,KERNEL,FATAL,1090,invalid (Inf-Inf)........................0,static,0.9981121567698398,0.9900791522208413,True,False
+4309890,2005-11-29 16:23:28.808738,DISCOVERY,INFO,146,"Node card VPD check: U11 node in processor card slot J05 do not match. VPD ecid 04CB80E0A02FFFFF10071C204EEA, found 075D0D52202FFFFF0A0E1B6048D9",static,0.9940914290361533,0.9900791522208413,True,False
+4600137,2005-12-03 07:57:40.385928,KERNEL,INFO,1415,"9009 total interrupts. 0 critical input interrupts. 0 microseconds total spent on critical input interrupts, 0 microseconds max time in a critical input interrupt.",static,0.9941762918148082,0.9652673008509263,True,False
+4670253,2005-12-10 03:40:58.885919,KERNEL,INFO,1431,ddr: Suppressing further CE interrupts,static,0.9990293819691347,0.9967613888500917,True,False
+4682354,2005-12-14 14:29:32.694519,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392180602136774,True,False
+4682399,2005-12-14 14:29:40.336007,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392180602136774,True,False
+4682520,2005-12-14 14:30:01.413031,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392222149538824,True,False
+4682586,2005-12-14 14:30:12.684206,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392293752508314,True,False
+4682736,2005-12-14 14:30:38.506216,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392859504366013,True,False
+4682741,2005-12-14 14:30:39.311803,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9392859504366013,True,False
+4682794,2005-12-14 14:30:48.422740,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9393435864071045,True,False
+4683388,2005-12-14 14:32:27.740800,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9394708805750868,True,False
+4683521,2005-12-14 14:32:43.247226,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9395589257079412,True,False
+4683619,2005-12-14 14:32:53.654373,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9415763358020152,True,False
+4683774,2005-12-14 14:33:10.252239,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9471049954828251,True,False
+4683801,2005-12-14 14:33:13.452144,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9472486851396437,True,False
+4684007,2005-12-14 14:33:36.691473,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9577607811618774,True,False
+4684128,2005-12-14 14:33:51.996022,APP,FATAL,570,"ciod: Error loading /g/g0/spelce1/Tuned/SPaSM-base/rundir/SPaSM.baseline: invalid or missing program image, Permission denied",static,0.9870927249615024,0.9689667289111574,True,False
+4696755,2005-12-19 01:50:24.305893,KERNEL,INFO,1057,1 L3 EDRAM error(s) (dcr 0x0157) detected and corrected over 8297 seconds,static,0.9733293966433235,0.9604297808241943,True,False
+4697514,2005-12-19 22:05:40.304103,KERNEL,INFO,72,ciod: pollControlDescriptors: Detected the debugger died.,static,0.9858040483081367,0.9598702829289681,True,False
+4697611,2005-12-19 22:16:07.020666,KERNEL,INFO,72,ciod: pollControlDescriptors: Detected the debugger died.,static,0.9858040483081367,0.9599761793716265,True,False
+4697775,2005-12-19 22:19:29.944248,KERNEL,INFO,72,ciod: pollControlDescriptors: Detected the debugger died.,static,0.9858040483081367,0.9715812761593935,True,False
+4742372,2005-12-27 15:30:09.176923,KERNEL,INFO,1055,"3 ddr error(s) detected and corrected on rank 0, symbol 18 over 27107 seconds",static,0.9079394433355316,0.08860324706206829,True,False
+4742514,2005-12-27 16:24:28.912958,KERNEL,INFO,1056,total of 7 ddr error(s) detected and corrected over 104344 seconds,static,0.9214566695956112,0.08860324706206829,True,False
+4742859,2005-12-28 07:12:48.491415,KERNEL,FATAL,1220,msr=0x0002f900 dear=0x00000000 esr=0x00000000 fpscr=0xa6320000,static,0.9941274957170816,0.08860324706206829,True,False
+4743763,2005-12-29 16:20:44.122369,DISCOVERY,INFO,146,"Node card VPD check: U01 node in processor card slot J02 do not match. VPD ecid 07450E10DD2FFFFF03051AC0DACF, found 04CE81D4D72FFFFF05081BE04AE4",static,0.9906817133087821,0.08860324706206829,True,False
+4743771,2005-12-29 23:18:45.827319,KERNEL,INFO,1055,"13 ddr error(s) detected and corrected on rank 0, symbol 26 over 40105 seconds",static,0.9381025036287678,0.08860324706206829,True,False
+4743893,2005-12-30 07:41:59.517094,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 30103 seconds,static,0.9187445966277653,0.08860324706206829,True,False
+4743906,2005-12-30 07:42:01.584606,KERNEL,INFO,1053,1 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 30106 seconds,static,0.9760870833546964,0.08860324706206829,True,False
+4744504,2005-12-30 17:24:21.832659,KERNEL,INFO,571,ciod: generated 100 core files for program /p/gb1/kubota/Nielsen1012/inferno,static,0.9928142442173972,0.08860324706206829,True,False
+4744546,2005-12-30 18:58:28.058594,KERNEL,INFO,1056,total of 1 ddr error(s) detected and corrected over 30175 seconds,static,0.9157114594806751,0.08860324706206829,True,False
+4744569,2005-12-30 18:58:30.464982,KERNEL,INFO,1055,"1 ddr error(s) detected and corrected on rank 0, symbol 22 over 30175 seconds",static,0.9029855786315524,0.08860324706206829,True,False

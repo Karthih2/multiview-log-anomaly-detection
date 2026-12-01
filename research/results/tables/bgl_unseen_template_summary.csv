@@ -1,0 +1,4 @@
+split,rows,unseen_rows,unseen_row_rate,templates,unseen_templates
+train,2828095,0,0.0,512,0
+validation,942699,399193,0.42345754052990403,670,469
+test,942699,750226,0.7958277244380232,1064,899

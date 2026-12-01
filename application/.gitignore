@@ -1,0 +1,26 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Frontend
+frontend/node_modules
+frontend/dist
+
+# App state and optional imports
+backend/storage/*
+artifacts/*
+!artifacts/README.md
+
+# Logs, except the demo samples
+*.log
+!samples/*.log
+
+# Tooling and local drafts
+design/.impeccable/
+docs/SEMANTIC_VIEW_NOTE.md
+docs/*.drawio
+docs/System Architecture*.gif
+docs/screenshots/navbar-*.png

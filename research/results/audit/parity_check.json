@@ -1,0 +1,6 @@
+{
+  "sample": "BGL_sample1of5_2005-06-16_to_2005-06-21_50000-lines_6.2pct-anomalies.log",
+  "rows": 50000,
+  "max_abs_diff": 0.0,
+  "identical": true
+}

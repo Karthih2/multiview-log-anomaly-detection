@@ -1,37 +1,23 @@
-# Python
-**/.venv/
-**/venv/
+# Repository-wide leftovers only. Each project keeps its own rules in
+# application/.gitignore and research/.gitignore.
 __pycache__/
 *.pyc
 .pytest_cache/
-.ipynb_checkpoints/
-
-# Node
-**/node_modules
-frontend/dist
-
-# Logs, except the demo files
-*.log
-!data/raw/samples/*.log
-
-# Data and app state
-/data/raw/BGL.log
-data/processed/*
-backend/storage/*
-.env
-
-# Tooling and editor leftovers
-.playwright-mcp/
-design/.impeccable/
 ~$*
 *.tmp
+.playwright-mcp/
 
-# Working notes and drafts, kept local
-research/README.old.md
-research/report_notes.md
-docs/SEMANTIC_VIEW_NOTE.md
-docs/LogSight Adaptive*.md
-docs/LogSight*Report*.docx
-docs/*.drawio
-docs/System Architecture*.gif
-docs/screenshots/navbar-*.png
+graphify-out/
+
+# Datasets: raw logs, stage outputs and non-BGL samples stay local (manifests and summaries stay tracked)
+research/data/raw/**
+!research/data/raw/**/
+!research/data/raw/**/manifest.json
+research/data/processed/**
+research/data/samples/thunderbird/**
+!research/data/samples/thunderbird/
+!research/data/samples/thunderbird/samples_summary.csv
+application/samples/thunderbird/**
+application/artifacts/thunderbird/**
+*.tar.gz
+*.log.gz

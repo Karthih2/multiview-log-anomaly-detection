@@ -1,0 +1,19 @@
+# Run from this folder (application/):  docker compose up --build
+# Dashboard: http://localhost:8080
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    volumes:
+      - ./backend/storage:/app/backend/storage
+      - ./artifacts:/app/artifacts:ro
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
