@@ -18,6 +18,8 @@ from app.pipeline.result import DriftSignal, RootCauseAnalysis, ViewScores
 
 # Guards a zero range in min-max scaling; same value the experiment uses inline.
 _RANGE_EPSILON = 1e-9
+# The 60% learning window must cover the semantic view's 30 prototypes, with margin.
+MIN_ROWS = 100
 COOCCURRENCE_COLUMNS = ["component_a", "component_b", "cooccurrence_count"]
 
 
@@ -33,6 +35,8 @@ def ingest(path: Path) -> tuple[pd.DataFrame, int]:
     df = fn("engine.ingest:clean")(raw)
     if df.empty:
         raise ValueError("No valid log lines found; the file does not match the expected log format.")
+    if len(df) < MIN_ROWS:
+        raise ValueError(f"Found {len(df)} valid BGL lines; at least {MIN_ROWS} are needed to learn normal behaviour.")
     # load_bgl drops lines with no message, so len(raw) under-counts; count the file itself.
     with open(path, "rb") as handle:
         readable_lines = sum(1 for line in handle if line.strip())

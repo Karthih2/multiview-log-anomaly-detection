@@ -1,0 +1,53 @@
+{
+  "dataset": "bgl",
+  "protocol": "fit on first 60% (learning window); thresholds chosen on validation labels only; test evaluated once after this file was written; the detector never reads labels",
+  "created_utc": "2026-12-02T06:37:24+00:00",
+  "seed": 42,
+  "engine_sha256": "1007f85f727f22bab6268445490ed3955c2947cdc94b61fb6f7a40282555514d",
+  "split": {
+    "train_end": 2828089,
+    "val_end": 3770786,
+    "n_rows": 4713483
+  },
+  "views": [
+    "semantic",
+    "structural",
+    "temporal"
+  ],
+  "thresholds_val_tuned": {
+    "semantic": {
+      "window": 5000,
+      "min_periods": 200,
+      "k": 3.0,
+      "min_scale": 0.05
+    },
+    "structural": {
+      "window": 5000,
+      "min_periods": 200,
+      "k": 2.0,
+      "min_scale": 0.01
+    },
+    "temporal": {
+      "window": 5000,
+      "min_periods": 200,
+      "k": 2.0,
+      "min_scale": 0.05
+    },
+    "logsight": {
+      "window": 1000,
+      "min_periods": 200,
+      "k": 2.0,
+      "min_scale": 0.01
+    }
+  },
+  "baseline_cutoffs_val_tuned": {
+    "rare_template": -1.9459101490553132,
+    "log_level": 4.0
+  },
+  "threshold_app_default": {
+    "method": "logsight",
+    "window": 200,
+    "lam": 1.5,
+    "source": "engine rolling_mad_threshold defaults, no labels"
+  }
+}

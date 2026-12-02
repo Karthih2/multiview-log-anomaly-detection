@@ -5,7 +5,7 @@ import torch
 
 
 def build_semantic_features(df: pd.DataFrame, batch_size: int = 256, per_line: bool = True,
-                            max_unique_lines: int = 200_000) -> np.ndarray:
+                            max_unique_lines: int = 400_000) -> np.ndarray:
     """One 384-D Sentence-BERT vector per row.
 
     With ``per_line`` the vector is of the line's own text (variable parts included), so two lines of

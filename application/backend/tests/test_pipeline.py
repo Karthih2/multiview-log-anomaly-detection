@@ -89,3 +89,17 @@ def test_upload_runs_full_pipeline(client):
     assert sum(i["n_anomalies"] for i in incidents["items"]) <= summary["n_anomalies"]
     assert {s["signal"] for s in client.get(f"{API}/runs/{run_id}/drift").json()} == {
         "embedding", "template_frequency"}
+
+
+@pytest.mark.parametrize("lines, message", [(None, "does not match"), (10, "at least")])
+def test_unusable_log_is_rejected_with_a_clear_message(tmp_path, lines, message):
+    from app.pipeline import stages
+
+    log = tmp_path / "bad.log"
+    if lines is None:
+        log.write_text("this is not a BGL line but it has more than ten words in it\n" * 200)
+    else:
+        with open(RAW_LOG, "rb") as f:
+            log.write_bytes(b"".join(islice(f, lines)))
+    with pytest.raises(ValueError, match=message):
+        stages.ingest(log)

@@ -21,3 +21,10 @@ application/samples/thunderbird/**
 application/artifacts/thunderbird/**
 *.tar.gz
 *.log.gz
+
+# Only the front-page README is versioned; other notes stay local.
+*.md
+!/README.md
+
+# Retired outputs kept on this PC only.
+archive/

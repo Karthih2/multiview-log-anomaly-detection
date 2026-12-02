@@ -131,10 +131,24 @@ def stage_score(dataset: str, force: bool = False) -> None:
     print(f"[score] done in {time.perf_counter() - t0:.0f}s")
 
 
+def baseline_scores(dataset: str, train_end: int, n_rows: int) -> dict[str, np.ndarray]:
+    """Two label-free baselines: templates rare in the learning window, and the log's own level."""
+    from logsight_engine.features.structural import build_structural_features
+    from logsight_engine.ingest import clean, load_bgl
+    cfg = yaml.safe_load((HERE / "config/datasets.yaml").read_text())[dataset]
+    df = clean(load_bgl(str(HERE / cfg["raw"]))).drop(columns=["label"])
+    ids = pd.read_parquet(paths(dataset)["scores"], columns=["template_id"])["template_id"].to_numpy()
+    if not len(df) == len(ids) == n_rows:
+        raise ValueError("raw log and saved scores are not row-aligned; rerun --stage score")
+    f = build_structural_features(df.assign(template_id=ids, params=[()] * n_rows), train_end_idx=train_end)
+    return {"rare_template": -np.log1p(f["template_global_freq"].to_numpy()),
+            "log_level": f["level_rank"].to_numpy(dtype=float)}
+
+
 def stage_evaluate(dataset: str, force: bool = False) -> None:
     from bgl_prep.threshold import flags, rolling_med_mad, threshold_from_stats
     from evaluation.bgl_metrics import binary_metrics
-    from evaluation.bgl_selection import search_threshold, seen_mask
+    from evaluation.bgl_selection import best_static_cutoff, search_threshold, seen_mask
     from logsight_engine.detection.threshold import rolling_mad_threshold
     p = paths(dataset)
     if p["frozen"].exists() and not force:
@@ -152,6 +166,8 @@ def stage_evaluate(dataset: str, force: bool = False) -> None:
         best, table = search_threshold(x[:ve], y_val, tr, ve)
         chosen[m] = {k: (int(v) if k in ("window", "min_periods") else float(v)) for k, v in best.items()}
         grid_rows.append(table.assign(method=m))
+    base = baseline_scores(dataset, tr, n)
+    cutoffs = {m: best_static_cutoff(x[tr:ve], y_val) for m, x in base.items()}
     pd.concat(grid_rows).round(4).to_csv(p["tab"] / "threshold_search_validation.csv", index=False)
     frozen = {"dataset": dataset,
               "protocol": "fit on first 60% (learning window); thresholds chosen on validation labels only; "
@@ -159,6 +175,7 @@ def stage_evaluate(dataset: str, force: bool = False) -> None:
               "created_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seed": SEED,
               "engine_sha256": engine_hash(), "split": split, "views": list(VIEWS),
               "thresholds_val_tuned": chosen,
+              "baseline_cutoffs_val_tuned": cutoffs,
               "threshold_app_default": {"method": "logsight", "window": 200, "lam": 1.5,
                                         "source": "engine rolling_mad_threshold defaults, no labels"}}
     p["frozen"].parent.mkdir(parents=True, exist_ok=True)
@@ -181,6 +198,8 @@ def stage_evaluate(dataset: str, force: bool = False) -> None:
         c = frozen["thresholds_val_tuned"][m]
         med, mad = rolling_med_mad(x, c["window"], c["min_periods"])
         add(m, "val_tuned", x, flags(x, threshold_from_stats(med, mad, c["k"], c["min_scale"])))
+    for m, x in base.items():
+        add(m, "val_tuned_static", x, x >= frozen["baseline_cutoffs_val_tuned"][m])
     d = frozen["threshold_app_default"]
     _, app_flags = rolling_mad_threshold(methods["logsight"], window=d["window"], lam=d["lam"])
     add("logsight", "app_default", methods["logsight"], app_flags)

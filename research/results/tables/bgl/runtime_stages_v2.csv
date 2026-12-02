@@ -1,0 +1,12 @@
+stage,seconds
+parse,81.1
+features_structural,1.1
+features_temporal,90.4
+features_semantic,1125.1
+fit_semantic,19.4
+score_semantic,7.8
+fit_structural,8.3
+score_structural,228.0
+score_temporal,407.3
+fusion,10.9
+total,2056.7

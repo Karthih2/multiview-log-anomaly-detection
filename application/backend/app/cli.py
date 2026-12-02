@@ -2,7 +2,6 @@
 
     python -m app.cli init-db
     python -m app.cli run <path-to-raw-log> [--max-lines N] [--name NAME]
-    python -m app.cli import-artifacts [--dir DIR] [--name NAME]
 """
 import argparse
 from itertools import islice
@@ -53,10 +52,6 @@ def main() -> int:
     run.add_argument("--max-lines", type=int, help="only process the first N lines of the file")
     run.add_argument("--name")
 
-    imp = commands.add_parser("import-artifacts", help="load the saved research outputs")
-    imp.add_argument("--dir", type=Path, help="defaults to the configured artifacts_dir")
-    imp.add_argument("--name")
-
     args = parser.parse_args()
     configure_logging()
     init_db()
@@ -64,19 +59,13 @@ def main() -> int:
     if args.command == "init-db":
         print(f"Database ready at {get_settings().database_url}")
         return 0
-    if args.command == "run":
-        path = args.path.resolve()
-        if not path.is_file():
-            parser.error(f"file not found: {path}")
-        kind = SourceKind.FILE
-        if args.max_lines:
-            path, kind = _head_copy(path, args.max_lines), SourceKind.UPLOAD
-        return _execute(args.name or path.name, kind, path)
-
-    directory = (args.dir or get_settings().artifacts_dir).resolve()
-    if not directory.is_dir():
-        parser.error(f"directory not found: {directory}")
-    return _execute(args.name or directory.name, SourceKind.ARTIFACTS, directory)
+    path = args.path.resolve()
+    if not path.is_file():
+        parser.error(f"file not found: {path}")
+    kind = SourceKind.FILE
+    if args.max_lines:
+        path, kind = _head_copy(path, args.max_lines), SourceKind.UPLOAD
+    return _execute(args.name or path.name, kind, path)
 
 
 if __name__ == "__main__":

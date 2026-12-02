@@ -7,7 +7,7 @@ import time
 
 import numpy as np
 import pandas as pd
-from sklearn.metrics import average_precision_score
+from sklearn.metrics import average_precision_score, precision_recall_curve
 
 from bgl_prep.threshold import flags, rolling_med_mad, threshold_from_stats
 
@@ -52,6 +52,13 @@ def search_threshold(x: np.ndarray, y_val: np.ndarray, train_end: int, val_end: 
     best = order.index[0]
     table["selected"] = table.index == best
     return table.loc[best, ["window", "min_periods", "k", "min_scale"]].to_dict(), table
+
+
+def best_static_cutoff(x_val: np.ndarray, y_val: np.ndarray) -> float:
+    """Fixed cutoff (flag when score >= cutoff) with the highest validation F1; used by the baselines."""
+    p, r, t = precision_recall_curve(y_val, x_val)
+    f1 = 2 * p[:-1] * r[:-1] / np.maximum(p[:-1] + r[:-1], 1e-12)
+    return float(t[f1.argmax()])
 
 
 def seen_mask(template_ids: np.ndarray, train_end: int) -> np.ndarray:

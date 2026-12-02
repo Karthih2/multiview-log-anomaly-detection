@@ -1,4 +1,6 @@
-"""Loads the research pipeline's saved full-dataset outputs (default: ``application/artifacts``).
+"""RETIRED: reads outputs of the old bgl_prep pipeline; no command or endpoint calls it.
+
+Loads the research pipeline's saved full-dataset outputs (default: ``application/artifacts``).
 
 Root-cause analysis is not in those files, so it is recomputed from the saved anomaly flags.
 """

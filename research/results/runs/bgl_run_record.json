@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-12-02T06:43:44+00:00",
+  "note": "written after the evaluation, on the same machine and environment",
+  "python": "3.10.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "hmmlearn": "0.3.3",
+    "drain3": "0.9.11",
+    "sentence-transformers": "6.1.0",
+    "torch": "2.14.0",
+    "transformers": "5.17.0",
+    "pyarrow": "25.0.1"
+  },
+  "embedding_model": "all-MiniLM-L6-v2",
+  "engine_sha256": "1007f85f727f22bab6268445490ed3955c2947cdc94b61fb6f7a40282555514d",
+  "engine_matches_frozen_config": true,
+  "files": {
+    "data/raw/bgl/BGL.log": {
+      "bytes": 743185031,
+      "sha256": "666130b15ef44eb32fd02bd053e6c6e007c37696b5e7e8b9d8e45b729876a5d2"
+    },
+    "data/processed/bgl/v2_scores.parquet": {
+      "bytes": 190414953,
+      "sha256": "82b12dbb99fd521d4d2f931e594c30fba62493cf6ab48e716e436c2efe166b1a"
+    },
+    "results/runs/bgl_frozen_config.json": {
+      "bytes": 1305,
+      "sha256": "0ab65bdccf615ede9465b1bfdc5131c6dedf80edcdcacaefd943546d5a88ccf8"
+    },
+    "results/tables/bgl/main_results_v2.csv": {
+      "bytes": 1513,
+      "sha256": "4a0b3cb5292227c11779416a43064e1f5143bc91b90f7b935ebce74983de6803"
+    },
+    "results/tables/bgl/seen_unseen_v2.csv": {
+      "bytes": 3058,
+      "sha256": "3f83850311f128126107990765b04b704f4bf2e6266b91731bdf3ec918937163"
+    }
+  }
+}
