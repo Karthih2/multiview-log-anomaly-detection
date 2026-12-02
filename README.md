@@ -15,48 +15,53 @@
   <img src="https://img.shields.io/badge/Research%20tests-60%20passed,%204%20skipped-7F011F?style=flat-square&labelColor=2A1514&logo=pytest&logoColor=F6EBCB" alt="Research tests: 60 passed, 4 skipped">
 </p>
 
-## About
+## 📖 About
 
-LogSight is a batch web application and research pipeline for BlueGene/L (BGL) logs. You upload a raw log, and it
-flags unusual lines, explains why each was flagged, groups them into incidents and ranks likely origin components.
+LogSight is a web application and research pipeline for **BlueGene/L (BGL)** supercomputer logs.
 
-**Why we built it.** Large systems write millions of log lines, and real failures hide among them. Labelled failures
-are rare, and fixed rules only catch problems someone expected. We wanted to know whether looking at a line from
-three sides, without labels, could find them.
+📤 Upload a log ➜ 🚩 flag unusual lines ➜ 💡 explain why ➜ 🧩 group into incidents ➜ 🔍 rank likely origins
 
-**What we found.** The combined score does not work well on BGL. A simple log-level rule does far better.
-The project is therefore an honest evaluation, with a working tool for inspecting logs.
+- 🤔 **Why we built it:** large systems write millions of log lines, and real failures hide among them.
+  Labelled failures are rare, and fixed rules only catch problems someone expected.
+- 🎯 **What we asked:** can looking at each line from three sides, without labels, find them?
+- ⚠️ **What we found:** not well enough. A simple log-level rule does far better.
+  So this project is an honest evaluation, with a working tool for inspecting logs.
 
-## How it works
+## ⚙️ How it works
 
-LogSight learns from the first 60% of a log, then scores every line three ways:
+<p align="center">
+  <img src="application/docs/System%20Architecture%204.png" alt="LogSight architecture" width="100%">
+</p>
+
+LogSight learns from the first 60% of a log, then checks every line three ways:
 
 | View | Question | Detector |
 |---|---|---|
-| Semantic | Is the message text unusual? | Sentence-BERT (`all-MiniLM-L6-v2`) and KMeans prototypes |
-| Structural | Is the line's shape unusual? | Isolation Forest and Local Outlier Factor |
-| Temporal | Is the timing or order unusual? | Hidden Markov Model and rolling z-score |
+| 🧠 Semantic | Is the message text unusual? | Sentence-BERT (`all-MiniLM-L6-v2`) and KMeans prototypes |
+| 🧱 Structural | Is the line's shape unusual? | Isolation Forest and Local Outlier Factor |
+| ⏱️ Temporal | Is the timing or order unusual? | Hidden Markov Model and rolling z-score |
 
-The scores are blended with per-line reliability weights. A rolling median + MAD cutoff flags lines.
-Flagged lines get a severity and an explanation, are grouped into incidents (10-minute chaining),
-and components are ranked as possible origins: appeared first 35%, severity 30%, frequency 20%, co-occurrence 15%.
+1. ⚖️ **Combine:** the three scores are blended with per-line reliability weights.
+2. 🚩 **Flag:** a rolling median + MAD cutoff picks unusual lines and gives each a severity.
+3. 🧩 **Group:** flags less than 10 minutes apart form one incident.
+4. 🔍 **Rank:** components are ranked as possible origins: appeared first 35%, severity 30%, frequency 20%, co-occurrence 15%.
 
-## Results on full BGL
+## 📊 Results on full BGL
 
-**The combined LogSight score does not work well on this data.** A simple log-level rule is far stronger.
+> ❌ **The combined LogSight score does not work well on this data.** 🏆 A simple log-level rule is far stronger.
 
 4,713,483 lines, split by time: 60% learning, 20% validation, 20% test (942,697 lines, 4.9% anomalies).
 Cutoffs were chosen on validation labels only. The detector never reads labels.
 
 | Method (test split) | AUC-ROC | AUC-PR | Precision | Recall | F1 |
 |---|---|---|---|---|---|
-| **LogSight (combined)** | **0.373** | **0.056** | 0.075 | 0.077 | 0.076 |
+| ❌ **LogSight (combined)** | **0.373** | **0.056** | 0.075 | 0.077 | 0.076 |
 | LogSight, app default cutoff | 0.373 | 0.056 | 0.069 | 0.135 | 0.092 |
 | Semantic view only | 0.333 | 0.082 | 0.183 | 0.086 | 0.117 |
 | Structural view only | 0.828 | 0.591 | 0.267 | 0.372 | 0.311 |
 | Temporal view only | 0.509 | 0.050 | 0.140 | 0.065 | 0.089 |
 | Baseline: rare template | 0.584 | 0.058 | 0.060 | 0.978 | 0.113 |
-| Baseline: log level | 0.977 | 0.528 | 0.519 | 1.000 | 0.683 |
+| 🏆 Baseline: log level | 0.977 | 0.528 | 0.519 | 1.000 | 0.683 |
 
 - AUC-ROC 0.5 is random ranking. The combined score is below it on test, and 0.610 on validation.
 - The structural view scored 0.828 on test but 0.430 on validation. Choosing it from the test result would be selection on test.
@@ -66,7 +71,7 @@ Cutoffs were chosen on validation labels only. The detector never reads labels.
 Saved evidence: [`research/results/tables/bgl/`](research/results/tables/bgl/) and
 [`research/results/runs/`](research/results/runs/) (locked settings and run record).
 
-## Phase I and Phase II
+## 🔁 Phase I and Phase II
 
 | | AUC-ROC | AUC-PR | F1 | How it was measured |
 |---|---|---|---|---|
@@ -76,7 +81,7 @@ Saved evidence: [`research/results/tables/bgl/`](research/results/tables/bgl/) a
 Phase II scores are **lower**. The improvement is in how the system is evaluated, not in the score.
 The two rows are not directly comparable, and Phase I figures must not be quoted as current performance.
 
-## Application
+## 🖥️ Application
 
 Upload a raw BGL log. The pipeline runs in the background and the dashboard shows an overview,
 time and component breakdown, incidents, the three views, flagged lines with explanations, templates,
@@ -87,7 +92,11 @@ The application and research engines are identical copies, and a score-parity ch
 
 Uploads that are empty, over the size limit, not BGL format, or under 100 valid lines are rejected with a message.
 
-## Run it
+## ▶️ Run it
+
+<details>
+<summary><b>Click for setup, test and research commands</b></summary>
+<br>
 
 Requires Python 3.10. Node.js 22 only to rebuild the dashboard. The first run downloads the embedding model.
 
@@ -115,7 +124,13 @@ python scripts/run_record.py             # data fingerprint and package versions
 research.bat parity                      # app and research score parity
 ```
 
-## Layout
+</details>
+
+## 📂 Layout
+
+<details>
+<summary><b>Click for the folder layout</b></summary>
+<br>
 
 | Folder | Contents |
 |---|---|
@@ -125,7 +140,9 @@ research.bat parity                      # app and research score parity
 `research/bgl_prep/` and `research/run_pipeline.py` are retired and kept for history.
 The report, paper and SRS describe these results.
 
-## Limitations
+</details>
+
+## 🚧 Limitations
 
 - BGL format only. Batch only, no streaming.
 - Unsupervised, and weak on the full test split (see above).
@@ -135,7 +152,7 @@ The report, paper and SRS describe these results.
 - Root-cause candidates are correlation-based guesses, not causal proof. They are not evaluated against ground truth.
 - Thunderbird is not supported.
 
-## Team
+## 🙌 Team
 
 **Jegadeeswaran D**, **Karthick S**, **Koushal V**
 
