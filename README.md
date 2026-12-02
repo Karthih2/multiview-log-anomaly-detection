@@ -141,7 +141,7 @@ The report, paper and SRS describe these results.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6EBCB,50:7F011F,100:F6EBCB&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6EBCB,100:7F011F&height=140&section=footer" width="100%"/>
 
 <br/>
 
