@@ -1,10 +1,33 @@
-<img src="https://img.shields.io/badge/LogSight-BGL%20Log%20Anomaly%20Detection%20%C2%B7%20Root--Cause-F6EBCB?style=for-the-badge&labelColor=7F011F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI0Y2RUJDQiIgZD0iTTYgN2gzdjE4SDZ6bTUgMGgxLjV2MThIMTF6bTQgMGg0djE4aC00em02IDBoMS41djE4SDIxem0zLjUgMEgyNnYxOGgtMS41eiIvPjwvc3ZnPg%3D%3D" width="100%">
+<img src="https://img.shields.io/badge/LogSight-Multi--View%20Log%20Anomaly%20Detection%20on%20BGL-F6EBCB?style=for-the-badge&labelColor=7F011F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI0Y2RUJDQiIgZD0iTTYgN2gzdjE4SDZ6bTUgMGgxLjV2MThIMTF6bTQgMGg0djE4aC00em02IDBoMS41djE4SDIxem0zLjUgMEgyNnYxOGgtMS41eiIvPjwvc3ZnPg%3D%3D" width="100%">
 
 <h1 align="center">LogSight: An Evaluation of Multi-View Unsupervised Log Anomaly Detection on BGL</h1>
 
-<p align="center">Unsupervised, batch analysis of BlueGene/L (BGL) logs. Final-year project, Department of Artificial Intelligence and Data Science.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-7F011F?style=flat-square&labelColor=2A1514&logo=python&logoColor=F6EBCB" alt="Python: 3.10">
+  <img src="https://img.shields.io/badge/FastAPI-backend-7F011F?style=flat-square&labelColor=2A1514&logo=fastapi&logoColor=F6EBCB" alt="FastAPI: backend">
+  <img src="https://img.shields.io/badge/React-19-7F011F?style=flat-square&labelColor=2A1514&logo=react&logoColor=F6EBCB" alt="React: 19">
+  <img src="https://img.shields.io/badge/scikit--learn-1.7-7F011F?style=flat-square&labelColor=2A1514&logo=scikitlearn&logoColor=F6EBCB" alt="scikit-learn: 1.7">
+  <img src="https://img.shields.io/badge/Sentence--BERT-MiniLM--L6--v2-7F011F?style=flat-square&labelColor=2A1514&logo=huggingface&logoColor=F6EBCB" alt="Sentence-BERT: MiniLM-L6-v2">
+  <img src="https://img.shields.io/badge/SQLite-storage-7F011F?style=flat-square&labelColor=2A1514&logo=sqlite&logoColor=F6EBCB" alt="SQLite: storage">
+  <img src="https://img.shields.io/badge/Dataset-BGL-7F011F?style=flat-square&labelColor=2A1514" alt="Dataset: BGL">
+  <img src="https://img.shields.io/badge/Learning-unsupervised-7F011F?style=flat-square&labelColor=2A1514" alt="Learning: unsupervised">
+  <img src="https://img.shields.io/badge/App%20tests-32%20passed-7F011F?style=flat-square&labelColor=2A1514&logo=pytest&logoColor=F6EBCB" alt="App tests: 32 passed">
+  <img src="https://img.shields.io/badge/Research%20tests-60%20passed,%204%20skipped-7F011F?style=flat-square&labelColor=2A1514&logo=pytest&logoColor=F6EBCB" alt="Research tests: 60 passed, 4 skipped">
+</p>
 
-## What it does
+## About
+
+LogSight is a batch web application and research pipeline for BlueGene/L (BGL) logs. You upload a raw log, and it
+flags unusual lines, explains why each was flagged, groups them into incidents and ranks likely origin components.
+
+**Why we built it.** Large systems write millions of log lines, and real failures hide among them. Labelled failures
+are rare, and fixed rules only catch problems someone expected. We wanted to know whether looking at a line from
+three sides, without labels, could find them.
+
+**What we found.** The combined score does not work well on BGL. A simple log-level rule does far better.
+The project is therefore an honest evaluation, with a working tool for inspecting logs.
+
+## How it works
 
 LogSight learns from the first 60% of a log, then scores every line three ways:
 
@@ -68,8 +91,7 @@ Uploads that are empty, over the size limit, not BGL format, or under 100 valid 
 
 Requires Python 3.10. Node.js 22 only to rebuild the dashboard. The first run downloads the embedding model.
 
-**Application** (Windows: double-click `application
-un.bat`):
+**Application** (Windows: double-click `application\run.bat`):
 
 ```bash
 cd application && ./run.sh          # http://127.0.0.1:8000, API docs at /docs
@@ -101,7 +123,7 @@ research.bat parity                      # app and research score parity
 | `research/` | `logsight_run.py` (final method), `logsight_engine/` (copy of the app engine), `evaluation/`, `results/`, `docs/` |
 
 `research/bgl_prep/` and `research/run_pipeline.py` are retired and kept for history.
-The report, paper and SRS describe these results. Some screenshots in them come from an earlier run.
+The report, paper and SRS describe these results.
 
 ## Limitations
 
@@ -119,7 +141,7 @@ The report, paper and SRS describe these results. Some screenshots in them come 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6EBCB,100:7F011F&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6EBCB,50:7F011F,100:F6EBCB&height=140&section=footer" width="100%"/>
 
 <br/>
 
