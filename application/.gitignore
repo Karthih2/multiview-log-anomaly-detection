@@ -12,7 +12,6 @@ frontend/dist
 # App state and optional imports
 backend/storage/*
 artifacts/*
-!artifacts/README.md
 
 # Logs, except the demo samples
 *.log

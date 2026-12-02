@@ -247,6 +247,7 @@ export default function SummarySheet() {
         <h2>How to read this</h2>
         <ul className="findings muted">
           <li>Flags come from unsupervised detectors. Some flagged lines are rare but harmless.</li>
+          <li>Accuracy is limited: on the full BGL test period the combined score ranked anomalies worse than chance. Treat flags as lines to inspect.</li>
           <li>Likely origins are ranked guesses from timing and co-occurrence. They are not proof of cause.</li>
         </ul>
       </section>

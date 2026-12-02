@@ -22,6 +22,4 @@ data/processed/
 # Large generated tables
 results/tables/bgl_malformed_rows.csv
 
-# No Markdown files except the README (report_notes.md stays local)
-*.md
-!README.md
+# Markdown rules live in the root .gitignore

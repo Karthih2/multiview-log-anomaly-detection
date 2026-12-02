@@ -1,4 +1,4 @@
-"""Run the BGL research pipeline (research/bgl_prep/ only; the legacy engine/ is not used).
+"""RETIRED (final method: logsight_run.py). Run the old BGL pipeline (research/bgl_prep/ only; the legacy engine/ is not used).
 
     python run_pipeline.py                  # all stages in order
     python run_pipeline.py --list

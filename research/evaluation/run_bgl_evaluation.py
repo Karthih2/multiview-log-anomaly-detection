@@ -1,4 +1,4 @@
-"""BGL evaluation entry point. Run from research/:  python -m evaluation.run_bgl_evaluation
+"""RETIRED (evaluates the old bgl_prep pipeline; final: logsight_run.py). BGL evaluation entry point. Run from research/:  python -m evaluation.run_bgl_evaluation
 
 Order enforces the protocol: (1) select on validation only, (2) write + reload the locked
 selection, (3) only then evaluate validation and test with that frozen configuration."""

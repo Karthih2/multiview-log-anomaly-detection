@@ -72,6 +72,7 @@
 /* ---------- Bento grid ---------- */
 .dash {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-width: 0;
 }
@@ -125,8 +126,8 @@
 .bento__cell--8 { grid-column: span 8; }
 .bento__cell--12 { grid-column: span 12; }
 
-/* Five KPI tiles share one row. */
-@media (min-width: 64.01rem) {
+/* Five KPI tiles share one row; 60 columns with gaps need a wide screen. */
+@media (min-width: 80rem) {
   .bento__cell--kpi {
     grid-column: span 12;
   }
@@ -888,6 +889,7 @@ table {
 /* ---------- Other report pages ---------- */
 .sheet {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-width: 0;
 }
